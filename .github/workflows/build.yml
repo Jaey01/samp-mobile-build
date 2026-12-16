@@ -26,6 +26,12 @@ jobs:
           "$SDKM" "platforms;android-35" "build-tools;35.0.0" \
             "ndk;25.1.8937393" "cmake;3.22.1"
 
+      - name: Fix header case
+        run: |
+          cd app/src/main/cpp/SAMPMOBILE/Deps/Bass
+          cp -n Bass.h bass.h
+          cp -n Bass_fx.h bass_fx.h
+
       - name: Build
         run: |
           echo "sdk.dir=$ANDROID_HOME" > local.properties
