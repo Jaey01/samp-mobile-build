@@ -29,8 +29,8 @@ jobs:
       - name: Fix header case
         run: |
           cd app/src/main/cpp/SAMPMOBILE/Deps/Bass
-          cp -n Bass.h bass.h
-          cp -n Bass_fx.h bass_fx.h
+          ln -sf Bass.h bass.h
+          ln -sf Bass_fx.h bass_fx.h
 
       - name: Build
         run: |
