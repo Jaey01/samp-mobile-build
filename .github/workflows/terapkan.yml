@@ -8,8 +8,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          git apply *.patch
-          rm *.patch
+          ls -la
+          P=$(find . -name '*.patch' -not -path './.git/*' | head -1)
+          echo "Patch ditemukan: $P"
+          test -n "$P"
+          git apply --ignore-whitespace "$P"
+          rm "$P"
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add -A
