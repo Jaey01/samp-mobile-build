@@ -7,13 +7,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - run: |
-          ls -la
-          P=$(find . -name '*.patch' -not -path './.git/*' | head -1)
-          echo "Patch ditemukan: $P"
-          test -n "$P"
-          git apply --ignore-whitespace "$P"
-          rm "$P"
+          git branch -a
+          C=$(git log --all --diff-filter=A --format=%H -n1 -- terjemah-indonesia.patch)
+          echo "Commit patch: $C"
+          test -n "$C"
+          git show $C:terjemah-indonesia.patch > /tmp/t.patch
+          git apply --ignore-whitespace /tmp/t.patch
+          rm -f terjemah-indonesia.patch
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add -A
