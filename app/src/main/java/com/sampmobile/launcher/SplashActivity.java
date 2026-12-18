@@ -98,7 +98,7 @@ public class SplashActivity extends AppCompatActivity implements GLSurfaceView.R
         if (EasyPermissions.hasPermissions(this, requiredPermissions)) {
             startApp();
         } else {
-            EasyPermissions.requestPermissions(this, "请允许应用所需权限", PERMISSION_REQUEST_CODE, requiredPermissions);
+            EasyPermissions.requestPermissions(this, "Izinkan izin yang dibutuhkan aplikasi", PERMISSION_REQUEST_CODE, requiredPermissions);
         }
     }
 
@@ -162,17 +162,17 @@ public class SplashActivity extends AppCompatActivity implements GLSurfaceView.R
         if (!Utils.isOnline(this)) {
             // dialog
             new AlertDialog.Builder(this)
-                    .setTitle("没有网络连接！")
-                    .setMessage("请连接网络后重试。")
-                    .setPositiveButton("重试", (dialog, which) -> {
+                    .setTitle("Tidak ada koneksi jaringan!")
+                    .setMessage("Hubungkan ke jaringan lalu coba lagi.")
+                    .setPositiveButton("Coba Lagi", (dialog, which) -> {
                         dialog.dismiss();
                         startApp();
-                    }).setNegativeButton("单机模式", (dialog, which) -> {
+                    }).setNegativeButton("Mode Offline", (dialog, which) -> {
                         if (isFinishing() || isDestroyed()) return;
                         AlertDialog alertDialog = new AlertDialog.Builder(this)
                                 .setTitle(R.string.offline_mode)
-                                .setMessage("确定要以单机模式启动游戏吗？")
-                                .setPositiveButton("是", (dialog2, which2) -> {
+                                .setMessage("Yakin ingin menjalankan game dalam mode offline?")
+                                .setPositiveButton("Ya", (dialog2, which2) -> {
                                     getSharedPreferences("samp_settings", Context.MODE_PRIVATE)
                                             .edit()
                                             .putBoolean("offline_mode", true)
@@ -187,7 +187,7 @@ public class SplashActivity extends AppCompatActivity implements GLSurfaceView.R
                                         e.printStackTrace();
                                     }
                                 })
-                                .setNegativeButton("否", (dialog2, which2) -> {
+                                .setNegativeButton("Tidak", (dialog2, which2) -> {
                                     dialog2.dismiss();
                                     startApp();
                                 })
@@ -335,13 +335,13 @@ public class SplashActivity extends AppCompatActivity implements GLSurfaceView.R
                 if (gameStatus == UpdateActivity.GameStatus.GameFilesUpdateRequired) {
                     try {
                         new AlertDialog.Builder(SplashActivity.this)
-                                .setTitle("更新：").setMessage("游戏文件需要更新！")
-                                .setPositiveButton("更新", (dialog, which) -> {
+                                .setTitle("Pembaruan: ").setMessage("File game perlu diperbarui!")
+                                .setPositiveButton("Perbarui", (dialog, which) -> {
                                     Intent intent = new Intent(SplashActivity.this, UpdateActivity.class);
                                     intent.putExtra("mode", UpdateActivity.UpdateMode.GameUpdate.name());
                                     startActivity(intent);
                                     finish();
-                                }).setNegativeButton("否", (dialog, which) -> {
+                                }).setNegativeButton("Tidak", (dialog, which) -> {
                                     startMain();
                                 }).setCancelable(false).show();
                     } catch (Exception e) {
@@ -363,7 +363,7 @@ public class SplashActivity extends AppCompatActivity implements GLSurfaceView.R
 
     public void quitApp() {
         if ((System.currentTimeMillis() - quit_time) > 2000) {
-            Toast.makeText(this, "再按一次退出", Toast.LENGTH_LONG).show();
+            Toast.makeText(this, "Tekan sekali lagi untuk keluar", Toast.LENGTH_LONG).show();
             quit_time = System.currentTimeMillis();
         } else {
             finish();

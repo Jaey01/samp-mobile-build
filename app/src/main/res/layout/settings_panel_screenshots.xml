@@ -9,7 +9,7 @@
     android:padding="@dimen/_12sdp"
     android:visibility="gone">
 
-    <!-- 卡片：截图模式选择 -->
+    <!-- Kartu: pilihan mode tangkapan layar -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -32,7 +32,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="游戏截图捕捉范围"
+                    android:text="Cakupan Tangkapan Layar Game"
                     android:textColor="@color/launcher_accent"
                     android:textSize="@dimen/_9ssp"
                     android:textStyle="bold" />
@@ -41,7 +41,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="@dimen/_1sdp"
-                    android:text="点击底部 F8 按键或输入 /ss 时默认截取的画面内容"
+                    android:text="Isi tampilan yang diambil secara default saat mengetuk tombol F8 di bawah atau mengetik /ss"
                     android:textColor="@color/launcher_text_dim"
                     android:textSize="@dimen/_7ssp" />
             </LinearLayout>
@@ -54,7 +54,7 @@
                 android:background="@drawable/launcher_btn_primary"
                 android:gravity="center"
                 android:paddingHorizontal="@dimen/_10sdp"
-                android:text="含界面与聊天"
+                android:text="Dengan antarmuka dan chat"
                 android:textColor="@color/launcher_on_accent"
                 android:textSize="@dimen/_8ssp"
                 android:textStyle="bold" />
@@ -66,14 +66,14 @@
                 android:background="@drawable/launcher_btn_outline"
                 android:gravity="center"
                 android:paddingHorizontal="@dimen/_10sdp"
-                android:text="仅游戏画面"
+                android:text="Hanya tampilan game"
                 android:textColor="@color/launcher_text"
                 android:textSize="@dimen/_8ssp"
                 android:textStyle="bold" />
         </LinearLayout>
     </LinearLayout>
 
-    <!-- 卡片：截图相册 -->
+    <!-- Kartu: album tangkapan layar -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -94,7 +94,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="共 0 张截图"
+                android:text="Total 0 tangkapan layar"
                 android:textColor="@color/launcher_text_dim"
                 android:textSize="@dimen/_8ssp" />
 
@@ -106,7 +106,7 @@
                 android:background="@drawable/launcher_btn_outline"
                 android:gravity="center"
                 android:paddingHorizontal="@dimen/_8sdp"
-                android:text="刷新列表"
+                android:text="Segarkan Daftar"
                 android:textColor="@color/launcher_accent"
                 android:textSize="@dimen/_7ssp"
                 android:textStyle="bold" />
@@ -118,7 +118,7 @@
                 android:background="@drawable/launcher_btn_danger"
                 android:gravity="center"
                 android:paddingHorizontal="@dimen/_8sdp"
-                android:text="清空截图"
+                android:text="Kosongkan Tangkapan Layar"
                 android:textColor="@color/launcher_danger"
                 android:textSize="@dimen/_7ssp"
                 android:textStyle="bold" />
@@ -141,7 +141,7 @@
                 android:layout_height="match_parent"
                 android:gravity="center"
                 android:lineSpacingExtra="4dp"
-                android:text="暂无游戏截图\n在游戏内点击底部键盘的 F8 按钮或输入 /ss 即可随时截图"
+                android:text="Belum ada tangkapan layar game\nDi dalam game, ketuk tombol F8 di keyboard bawah atau ketik /ss untuk mengambil tangkapan layar kapan saja"
                 android:textColor="@color/launcher_text_dim"
                 android:textSize="@dimen/_8ssp" />
         </FrameLayout>

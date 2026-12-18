@@ -16,7 +16,7 @@
         android:orientation="vertical"
         android:padding="@dimen/_12sdp">
 
-        <!-- 卡片：界面显示开关 -->
+        <!-- Kartu: saklar tampilan antarmuka -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -27,7 +27,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="屏幕界面元素"
+                android:text="Elemen Antarmuka Layar"
                 android:textColor="@color/launcher_accent"
                 android:textSize="@dimen/_9ssp"
                 android:textStyle="bold" />
@@ -37,11 +37,11 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/_2sdp"
                 android:layout_marginBottom="@dimen/_6sdp"
-                android:text="自定义 HUD、雷达小地图、准星样式、快捷按键与玩家头顶信息显示"
+                android:text="Atur HUD kustom, radar minimap, gaya crosshair, tombol pintasan, dan tampilan info di atas kepala pemain"
                 android:textColor="@color/launcher_text_dim"
                 android:textSize="@dimen/_7ssp" />
 
-            <!-- 显示 GTA 原版 HUD -->
+            <!-- Tampilkan HUD asli GTA -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -59,7 +59,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="显示 GTA 原版 HUD（血量/武器/金钱）"
+                        android:text="Tampilkan HUD Asli GTA (darah/senjata/uang)"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -68,7 +68,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="显示右上角生命值、防弹衣、武器图标、通缉星级与现金"
+                        android:text="Tampilkan darah, armor, ikon senjata, bintang wanted, dan uang tunai di kanan atas"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -86,7 +86,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 显示左下角雷达小地图 -->
+            <!-- Tampilkan radar minimap di kiri bawah -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -104,7 +104,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="显示左下角雷达小地图"
+                        android:text="Tampilkan Radar Minimap di Kiri Bawah"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -113,7 +113,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="显示圆形雷达小地图与地图标记点"
+                        android:text="Tampilkan radar minimap bulat dan penanda peta"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -131,7 +131,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 点击雷达打开大地图/暂停菜单 -->
+            <!-- Ketuk radar untuk membuka peta besar/menu jeda -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -149,7 +149,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="点击雷达打开大地图"
+                        android:text="Ketuk Radar untuk Membuka Peta Besar"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -158,7 +158,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="允许轻触左下角雷达进入全屏地图，关闭可防止战斗时摇杆误触弹出地图"
+                        android:text="Izinkan ketukan ringan di radar kiri bawah untuk membuka peta layar penuh; matikan agar peta tidak muncul karena joystick tersentuh saat bertarung"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -176,7 +176,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 准星样式选择 -->
+            <!-- Pilihan gaya crosshair -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -194,7 +194,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="武器准星样式"
+                        android:text="Gaya Crosshair Senjata"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -203,7 +203,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="切换原版准星、竞技精简十字、中心高亮圆点或隐藏准星"
+                        android:text="Ganti antara crosshair asli, silang ringkas kompetitif, titik terang di tengah, atau sembunyikan crosshair"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -219,7 +219,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 帧率状态显示 -->
+            <!-- Tampilan status frame rate -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -237,7 +237,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="实时帧率显示"
+                        android:text="Tampilan Frame Rate Real-time"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -246,7 +246,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="在屏幕边缘显示当前游戏运行帧数"
+                        android:text="Tampilkan FPS game saat ini di tepi layar"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -264,7 +264,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 右侧击杀信息框 -->
+            <!-- Kotak info kill di kanan -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -282,7 +282,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="右侧击杀通报窗口"
+                        android:text="Jendela Notifikasi Kill di Kanan"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -291,7 +291,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="显示服务器玩家之间的击杀与死亡图标列表"
+                        android:text="Tampilkan daftar ikon kill dan kematian antar pemain di server"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -309,7 +309,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 玩家头顶昵称与血条 -->
+            <!-- Nickname dan bar darah di atas kepala pemain -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -327,7 +327,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="玩家头顶昵称与血条"
+                        android:text="Nickname dan Bar Darah di Atas Kepala Pemain"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -336,7 +336,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="渲染视野内其他玩家与机器人的名字、生命值与护甲条"
+                        android:text="Render nama, darah, dan bar armor pemain dan bot lain yang terlihat"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -354,7 +354,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 玩家名字上方显示持有武器图标 -->
+            <!-- Ikon senjata yang dipegang di atas nama pemain -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -372,7 +372,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="玩家名字上方显示持有武器"
+                        android:text="Tampilkan Senjata di Atas Nama Pemain"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -381,7 +381,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="在其他玩家头顶昵称正上方显示其当前手持的武器图标徽章"
+                        android:text="Tampilkan lencana ikon senjata yang sedang dipegang tepat di atas nickname pemain lain"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -399,7 +399,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 底部快捷功能键盘 -->
+            <!-- Keyboard fungsi pintasan bawah -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -417,7 +417,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="底部快捷功能键盘"
+                        android:text="Keyboard Fungsi Pintasan Bawah"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -426,7 +426,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="在左下角提供可展开的 TAB、ALT、Y、N、H、G、F 快捷按键栏"
+                        android:text="Sediakan bar tombol pintasan TAB, ALT, Y, N, H, G, F yang bisa dibuka di kiri bawah"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -444,7 +444,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 快捷键盘显示 F8 截图键 -->
+            <!-- Keyboard pintasan menampilkan tombol tangkapan layar F8 -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -462,7 +462,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="快捷键盘包含 F8 截图键"
+                        android:text="Keyboard Pintasan Menyertakan Tombol Tangkapan Layar F8"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -471,7 +471,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="在底部快捷功能键盘末尾显示 F8 一键截图按钮"
+                        android:text="Tampilkan tombol tangkapan layar sekali ketuk F8 di akhir keyboard fungsi pintasan bawah"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -489,7 +489,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 剧情与提示字幕 -->
+            <!-- Subtitle cerita dan petunjuk -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -507,7 +507,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="底部提示与剧情字幕"
+                        android:text="Petunjuk Bawah dan Subtitle Cerita"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -516,7 +516,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="显示游戏画面底部的任务字幕与提示文本"
+                        android:text="Tampilkan subtitle misi dan teks petunjuk di bagian bawah layar game"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -530,7 +530,7 @@
             </LinearLayout>
         </LinearLayout>
 
-        <!-- 卡片：聊天与输入法设置 -->
+        <!-- Kartu: pengaturan chat dan metode input -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -543,12 +543,12 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:tag="theme_accent_text"
-                android:text="字体、3D 文本与聊天设置"
+                android:text="Pengaturan Font, Teks 3D, dan Chat"
                 android:textColor="@color/launcher_accent"
                 android:textSize="@dimen/_9ssp"
                 android:textStyle="bold" />
 
-            <!-- 游戏字体选择 -->
+            <!-- Pilihan font game -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -567,7 +567,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="游戏字体样式"
+                        android:text="Gaya Font Game"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -576,7 +576,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="选择聊天、头顶名字与 3D 文本字体（自定义字体请放入 SAMP/fonts/custom.ttf）"
+                        android:text="Pilih font untuk chat, nama di atas kepala, dan teks 3D (untuk font kustom letakkan di SAMP/fonts/custom.ttf)"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -592,7 +592,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 玩家名字与血条缩放 -->
+            <!-- Skala nama dan bar darah pemain -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -610,7 +610,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="玩家头顶名字与血条大小"
+                        android:text="Ukuran Nama dan Bar Darah di Atas Kepala Pemain"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -619,7 +619,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="独立缩放玩家头顶昵称、生命护甲条与武器图标尺寸"
+                        android:text="Atur skala terpisah untuk nickname, bar darah dan armor, serta ikon senjata di atas kepala pemain"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -650,7 +650,7 @@
                 android:layout_marginTop="@dimen/_4sdp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 3DText 场景文字大小 -->
+            <!-- Ukuran teks adegan 3DText -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -668,7 +668,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="3D 场景文本 (3DText) 大小"
+                        android:text="Ukuran Teks Adegan 3D (3DText)"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -677,7 +677,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="独立缩放服务器在建筑物、NPC 与车牌处创建的 3D 悬浮文字大小"
+                        android:text="Atur skala terpisah untuk teks melayang 3D yang dibuat server di bangunan, NPC, dan pelat nomor"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -708,7 +708,7 @@
                 android:layout_marginTop="@dimen/_4sdp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 使用系统输入法键盘 -->
+            <!-- Pakai keyboard input sistem -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -727,7 +727,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="使用手机系统输入法"
+                        android:text="Gunakan Keyboard Sistem Ponsel"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -736,7 +736,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="聊天打字时直接唤起手机输入法，方便输入中文与表情"
+                        android:text="Saat mengetik chat langsung memanggil keyboard ponsel, memudahkan mengetik huruf Mandarin dan emoji"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -754,7 +754,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 聊天消息时间前缀 -->
+            <!-- Awalan waktu pesan chat -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -772,7 +772,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="显示聊天消息时间"
+                        android:text="Tampilkan Waktu Pesan Chat"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -781,7 +781,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="在每条聊天消息前方显示时分秒时间标记"
+                        android:text="Tampilkan penanda waktu jam:menit:detik di depan setiap pesan chat"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -799,7 +799,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 聊天文字描边阴影 -->
+            <!-- Garis tepi dan bayangan teks chat -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -817,7 +817,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="聊天文字描边阴影"
+                        android:text="Garis Tepi dan Bayangan Teks Chat"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -826,7 +826,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="为聊天文字添加黑色外描边，在明亮天空背景下依然清晰易读"
+                        android:text="Tambahkan garis tepi hitam pada teks chat agar tetap jelas dibaca di latar langit yang terang"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -844,7 +844,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 聊天显示行数 -->
+            <!-- Jumlah baris chat -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -862,7 +862,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="聊天窗口显示行数"
+                        android:text="Jumlah Baris Jendela Chat"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -871,7 +871,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="单页同时展示的聊天消息行数（5 至 20 行）"
+                        android:text="Jumlah baris pesan chat yang ditampilkan sekaligus dalam satu halaman (5 sampai 20 baris)"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -921,7 +921,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 聊天与界面字号 -->
+            <!-- Ukuran font chat dan antarmuka -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -939,7 +939,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="聊天与界面字体大小"
+                        android:text="Ukuran Font Chat dan Antarmuka"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -948,7 +948,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="调节聊天消息与服务器弹窗文字字号（默认 25）"
+                        android:text="Atur ukuran teks pesan chat dan popup server (default 25)"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -974,7 +974,7 @@
             </LinearLayout>
         </LinearLayout>
 
-        <!-- 卡片：聊天窗口位置与尺寸 -->
+        <!-- Kartu: posisi dan ukuran jendela chat -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -999,7 +999,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:tag="theme_accent_text"
-                        android:text="聊天窗口位置与尺寸"
+                        android:text="Posisi dan Ukuran Jendela Chat"
                         android:textColor="@color/launcher_accent"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -1008,7 +1008,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="微调聊天框在屏幕上的坐标与宽高区域"
+                        android:text="Atur halus koordinat serta lebar dan tinggi area kotak chat di layar"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -1021,13 +1021,13 @@
                     android:gravity="center"
                     android:paddingHorizontal="@dimen/_8sdp"
                     android:tag="theme_accent_text"
-                    android:text="重置聊天框布局"
+                    android:text="Reset Tata Letak Kotak Chat"
                     android:textColor="@color/launcher_accent"
                     android:textSize="@dimen/_7ssp"
                     android:textStyle="bold" />
             </LinearLayout>
 
-            <!-- 水平位置偏移 -->
+            <!-- Geser posisi horizontal -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -1039,7 +1039,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="水平位置偏移"
+                    android:text="Geser Posisi Horizontal"
                     android:textColor="@color/launcher_text"
                     android:textSize="@dimen/_8ssp"
                     android:textStyle="bold" />
@@ -1064,7 +1064,7 @@
                     android:textStyle="bold" />
             </LinearLayout>
 
-            <!-- 垂直位置偏移 -->
+            <!-- Geser posisi vertikal -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -1075,7 +1075,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="垂直位置偏移"
+                    android:text="Geser Posisi Vertikal"
                     android:textColor="@color/launcher_text"
                     android:textSize="@dimen/_8ssp"
                     android:textStyle="bold" />
@@ -1100,7 +1100,7 @@
                     android:textStyle="bold" />
             </LinearLayout>
 
-            <!-- 窗口宽度 -->
+            <!-- Lebar jendela -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -1111,7 +1111,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="聊天窗口宽度"
+                    android:text="Lebar Jendela Chat"
                     android:textColor="@color/launcher_text"
                     android:textSize="@dimen/_8ssp"
                     android:textStyle="bold" />
@@ -1136,7 +1136,7 @@
                     android:textStyle="bold" />
             </LinearLayout>
 
-            <!-- 窗口高度 -->
+            <!-- Tinggi jendela -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -1147,7 +1147,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="聊天窗口高度"
+                    android:text="Tinggi Jendela Chat"
                     android:textColor="@color/launcher_text"
                     android:textSize="@dimen/_8ssp"
                     android:textStyle="bold" />

@@ -62,7 +62,7 @@ public class ModManager {
         public File file;
         public boolean enabled;
         public long sizeBytes;
-        public String abiLabel;    // for .so: "64位 (arm64-v8a)", "32位 (armeabi-v7a)", etc.
+        public String abiLabel;    // for .so: "64-bit (arm64-v8a)", "32-bit (armeabi-v7a)", etc.
         public boolean abiCompatible = true;
         public boolean isJPatch;
     }
@@ -70,7 +70,7 @@ public class ModManager {
     public static class ElfInfo {
         public boolean valid;
         public boolean is64Bit;
-        public String abiName; // "arm64-v8a", "armeabi-v7a", "未知架构", "非 ELF 文件"
+        public String abiName; // "arm64-v8a", "armeabi-v7a", "Arsitektur tidak dikenal", "Bukan file ELF"
         public boolean matchesProcess;
     }
 
@@ -118,7 +118,7 @@ public class ModManager {
     }
 
     public static String getProcessAbiLabel() {
-        return is64BitProcess() ? "64位 (arm64-v8a)" : "32位 (armeabi-v7a)";
+        return is64BitProcess() ? "64-bit (arm64-v8a)" : "32-bit (armeabi-v7a)";
     }
 
     public static File getGameFilesDir(Context ctx) {
@@ -208,7 +208,7 @@ public class ModManager {
 
     public static ElfInfo inspectElfAbi(File file) {
         ElfInfo info = new ElfInfo();
-        info.abiName = "非 ELF 文件";
+        info.abiName = "Bukan file ELF";
         if (file == null || !file.isFile() || file.length() < 20) {
             return info;
         }
@@ -227,14 +227,14 @@ public class ModManager {
         info.valid = true;
         if (eiClass == 2 && eMachine == 183) { // ELFCLASS64 + EM_AARCH64
             info.is64Bit = true;
-            info.abiName = "64位 (arm64-v8a)";
+            info.abiName = "64-bit (arm64-v8a)";
             info.matchesProcess = is64BitProcess();
         } else if (eiClass == 1 && eMachine == 40) { // ELFCLASS32 + EM_ARM
             info.is64Bit = false;
-            info.abiName = "32位 (armeabi-v7a)";
+            info.abiName = "32-bit (armeabi-v7a)";
             info.matchesProcess = !is64BitProcess();
         } else {
-            info.abiName = "不兼容架构 (machine=" + eMachine + ")";
+            info.abiName = "Arsitektur tidak kompatibel (machine=" + eMachine + ")";
             info.matchesProcess = false;
         }
         return info;
@@ -558,7 +558,7 @@ public class ModManager {
             destRoot = new File(getModLoaderDir(ctx), folderName + "_" + (suffix++));
         }
         if (!destRoot.mkdirs()) {
-            throw new IOException("无法创建目录: " + destRoot.getName());
+            throw new IOException("Tidak dapat membuat direktori: " + destRoot.getName());
         }
 
         String canonicalDest = destRoot.getCanonicalPath() + File.separator;
@@ -568,14 +568,14 @@ public class ModManager {
         final long MAX_ZIP_TOTAL_BYTES = 512L * 1024L * 1024L;
 
         try (InputStream raw = ctx.getContentResolver().openInputStream(uri)) {
-            if (raw == null) throw new IOException("无法读取所选文件");
+            if (raw == null) throw new IOException("Tidak dapat membaca file yang dipilih");
             try (ZipInputStream zis = new ZipInputStream(raw)) {
                 byte[] buf = new byte[8192];
                 ZipEntry entry;
                 int entryCount = 0;
                 while ((entry = zis.getNextEntry()) != null) {
                     if (++entryCount > MAX_ZIP_ENTRIES) {
-                        throw new IOException("压缩包内条目数超过限制 (" + MAX_ZIP_ENTRIES + ")");
+                        throw new IOException("Jumlah entri dalam arsip melebihi batas (" + MAX_ZIP_ENTRIES + ")");
                     }
                     String entryName = entry.getName().replace('\\', '/');
                     if (entryName.startsWith("/") || entryName.contains("..")) {
@@ -598,7 +598,7 @@ public class ModManager {
                             while ((n = zis.read(buf)) > 0) {
                                 totalExtractedBytes += n;
                                 if (totalExtractedBytes > MAX_ZIP_TOTAL_BYTES) {
-                                    throw new IOException("压缩包解压总大小超过 512 MB 限制");
+                                    throw new IOException("Total ukuran ekstraksi arsip melebihi batas 512 MB");
                                 }
                                 fos.write(buf, 0, n);
                             }
@@ -615,7 +615,7 @@ public class ModManager {
 
         if (extractedFiles == 0) {
             deleteRecursive(destRoot);
-            throw new IOException("压缩包内未找到有效文件");
+            throw new IOException("Tidak ditemukan file valid dalam arsip");
         }
 
         // Flatten nested non-GTA wrapper folders (e.g. MyHud.zip -> Android/data/com.rockstargames.gtasa/files/texdb/... => texdb/...)
@@ -733,50 +733,50 @@ public class ModManager {
     static List<JPatchOption> buildKnownJPatchCatalog() {
         List<JPatchOption> list = new ArrayList<>();
         // Safe & high-value GTA:SA 2.10 fixes (exact keys from official net.rusjj.jpatch.ini)
-        list.add(new JPatchOption("Gameplay", "Fix210Crash", "修复 2.10 原版随机崩溃",
-                "应用 2.10 引擎崩溃补丁（推荐开启）", true, "1", true));
-        list.add(new JPatchOption("Gameplay", "GetCompositeMatrixFixPossibleCrash", "修复矩阵合成崩溃",
-                "防止模型/骨骼矩阵空指针崩溃", true, "1", true));
-        list.add(new JPatchOption("Gameplay", "FixCollisionAllocatingData", "修复碰撞分配异常",
-                "修复动态碰撞数据分配越界崩溃", true, "1", true));
-        list.add(new JPatchOption("Gameplay", "FixEnterVehicleTasks", "修复上车任务异常",
-                "修复部分情形下上车动作卡住问题", true, "1", true));
-        list.add(new JPatchOption("Gameplay", "FixChassisSwingingHighFPS", "高帧率载具防抖动",
-                "修复 60+ FPS 下车辆底盘剧烈晃动", true, "1", true));
-        list.add(new JPatchOption("Gameplay", "FixVehiclesSpeedHighFPS", "高帧率载具速度修正",
-                "修复高帧率下车辆加速与阻力异常", true, "1", true));
-        list.add(new JPatchOption("Visual", "FixFogWall", "修复雾气背后黑墙",
-                "修复默认着色器下远景雾墙显示异常", true, "1", true));
-        list.add(new JPatchOption("Visual", "FixWheelsRotationSpeed", "高帧率车轮转速修正",
-                "修复高帧率下车轮旋转速度过快", true, "1", true));
-        list.add(new JPatchOption("Visual", "FixGreenTextures", "修复绿色贴图异常",
-                "修复部分 GPU/贴图组合发绿问题", true, "1", true));
-        list.add(new JPatchOption("Visual", "SP_BilinearFilterForPlate", "修复车牌双线性过滤",
-                "提升载具车牌清晰度（SilentPatch）", true, "1", true));
-        list.add(new JPatchOption("Visual", "FixAdjustableSizeLowering", "修复 HUD 缩放偏移",
-                "修复 Adjustable.cfg 自定义 HUD 按钮尺寸偏移", true, "1", true));
-        list.add(new JPatchOption("Visual", "FixXclipseCrash", "修复 Xclipse/Adreno 着色器崩溃",
-                "增强部分新 GPU 驱动下的渲染稳定性", true, "1", true));
+        list.add(new JPatchOption("Gameplay", "Fix210Crash", "Perbaiki crash acak 2.10 versi asli",
+                "Terapkan patch crash engine 2.10 (disarankan aktif)", true, "1", true));
+        list.add(new JPatchOption("Gameplay", "GetCompositeMatrixFixPossibleCrash", "Perbaiki crash komposisi matriks",
+                "Cegah crash null pointer matriks model/tulang", true, "1", true));
+        list.add(new JPatchOption("Gameplay", "FixCollisionAllocatingData", "Perbaiki anomali alokasi collision",
+                "Perbaiki crash akibat alokasi data collision dinamis di luar batas", true, "1", true));
+        list.add(new JPatchOption("Gameplay", "FixEnterVehicleTasks", "Perbaiki anomali misi naik kendaraan",
+                "Perbaiki animasi naik kendaraan yang macet pada beberapa kondisi", true, "1", true));
+        list.add(new JPatchOption("Gameplay", "FixChassisSwingingHighFPS", "Anti-getar kendaraan di FPS tinggi",
+                "Perbaiki sasis kendaraan bergetar hebat di atas 60 FPS", true, "1", true));
+        list.add(new JPatchOption("Gameplay", "FixVehiclesSpeedHighFPS", "Koreksi kecepatan kendaraan di FPS tinggi",
+                "Perbaiki akselerasi dan hambatan kendaraan yang janggal di FPS tinggi", true, "1", true));
+        list.add(new JPatchOption("Visual", "FixFogWall", "Perbaiki dinding hitam di balik kabut",
+                "Perbaiki tampilan dinding kabut di kejauhan pada shader default", true, "1", true));
+        list.add(new JPatchOption("Visual", "FixWheelsRotationSpeed", "Koreksi putaran roda di FPS tinggi",
+                "Perbaiki roda berputar terlalu cepat di FPS tinggi", true, "1", true));
+        list.add(new JPatchOption("Visual", "FixGreenTextures", "Perbaiki tekstur hijau",
+                "Perbaiki masalah tekstur berwarna hijau pada beberapa kombinasi GPU/tekstur", true, "1", true));
+        list.add(new JPatchOption("Visual", "SP_BilinearFilterForPlate", "Perbaiki filter bilinear pelat nomor",
+                "Tingkatkan kejelasan pelat nomor kendaraan (SilentPatch)", true, "1", true));
+        list.add(new JPatchOption("Visual", "FixAdjustableSizeLowering", "Perbaiki pergeseran skala HUD",
+                "Perbaiki pergeseran ukuran tombol HUD kustom di Adjustable.cfg", true, "1", true));
+        list.add(new JPatchOption("Visual", "FixXclipseCrash", "Perbaiki crash shader Xclipse/Adreno",
+                "Tingkatkan stabilitas render pada beberapa driver GPU baru", true, "1", true));
 
         // Caution: overlap with SAMPMOBILE hooks/patches — disabled in SA-MP safe preset
-        list.add(new JPatchOption("Gameplay", "MultiTouch4", "JPatch 四指触控补丁 [联机冲突]",
-                "本端已内置 MultiTouch 拦截与 MonetLoader/CLEO 触控路由，建议关闭以免冲突", false, "0", true));
-        list.add(new JPatchOption("Gameplay", "BuffStreamingMem", "JPatch 固定流送扩容 [联机慎用]",
-                "本端已内置 CStreaming×3 扩容，重复开启可能加大内存压力", false, "0", true));
-        list.add(new JPatchOption("Gameplay", "DynamicStreamingMem", "JPatch 动态流送扩容 [联机慎用]",
-                "与本端内置流送内存策略重叠，联机安全预设默认关闭", false, "0", true));
-        list.add(new JPatchOption("Visual", "EnableAnimatedTextures", "JPatch UV 动画补丁 [联机冲突]",
-                "本端已自研 2.10 有界 UVAnim 驱动，建议关闭以免重复 Hook", false, "0", true));
-        list.add(new JPatchOption("Visual", "FixCrosshair", "JPatch 准星修正 [联机冲突]",
-                "本端已内置联机准星 Hook，建议关闭以免冲突", false, "0", true));
-        list.add(new JPatchOption("Gameplay", "ForceLoadDXT", "强制 DXT 贴图格式 [联机冲突]",
-                "本端已自动按实际存在的 texdb 格式加载，开启会导致黑贴图", false, "0", true));
-        list.add(new JPatchOption("Gameplay", "ForceLoadETC", "强制 ETC 贴图格式 [联机冲突]",
-                "本端已自动选择贴图格式，不建议强制覆盖", false, "0", true));
-        list.add(new JPatchOption("Gameplay", "ForceLoadPVR", "强制 PVR 贴图格式 [联机冲突]",
-                "本端已自动选择贴图格式，不建议强制覆盖", false, "0", true));
-        list.add(new JPatchOption("Visual", "AlwaysDrawWantedStars", "常显通缉星级 [联机慎用]",
-                "联机通缉星级由服务端控制，默认关闭", false, "0", true));
+        list.add(new JPatchOption("Gameplay", "MultiTouch4", "Patch sentuhan empat jari JPatch [bentrok multiplayer]",
+                "Client ini sudah punya penyadap MultiTouch dan routing sentuhan MonetLoader/CLEO bawaan, disarankan dimatikan agar tidak bentrok", false, "0", true));
+        list.add(new JPatchOption("Gameplay", "BuffStreamingMem", "Perluasan streaming tetap JPatch [hati-hati di multiplayer]",
+                "Client ini sudah punya perluasan CStreaming×3 bawaan, mengaktifkannya lagi bisa menambah tekanan memori", false, "0", true));
+        list.add(new JPatchOption("Gameplay", "DynamicStreamingMem", "Perluasan streaming dinamis JPatch [hati-hati di multiplayer]",
+                "Tumpang tindih dengan strategi memori streaming bawaan client ini, preset aman multiplayer mematikannya secara default", false, "0", true));
+        list.add(new JPatchOption("Visual", "EnableAnimatedTextures", "Patch animasi UV JPatch [bentrok multiplayer]",
+                "Client ini sudah punya driver UVAnim 2.10 terbatas buatan sendiri, disarankan dimatikan agar tidak ada Hook ganda", false, "0", true));
+        list.add(new JPatchOption("Visual", "FixCrosshair", "Koreksi crosshair JPatch [bentrok multiplayer]",
+                "Client ini sudah punya Hook crosshair multiplayer bawaan, disarankan dimatikan agar tidak bentrok", false, "0", true));
+        list.add(new JPatchOption("Gameplay", "ForceLoadDXT", "Paksa format tekstur DXT [bentrok multiplayer]",
+                "Client ini otomatis memuat sesuai format texdb yang ada, mengaktifkannya akan menyebabkan tekstur hitam", false, "0", true));
+        list.add(new JPatchOption("Gameplay", "ForceLoadETC", "Paksa format tekstur ETC [bentrok multiplayer]",
+                "Client ini otomatis memilih format tekstur, tidak disarankan dipaksa", false, "0", true));
+        list.add(new JPatchOption("Gameplay", "ForceLoadPVR", "Paksa format tekstur PVR [bentrok multiplayer]",
+                "Client ini otomatis memilih format tekstur, tidak disarankan dipaksa", false, "0", true));
+        list.add(new JPatchOption("Visual", "AlwaysDrawWantedStars", "Selalu tampilkan bintang wanted [hati-hati di multiplayer]",
+                "Bintang wanted di multiplayer dikontrol server, default dimatikan", false, "0", true));
         return list;
     }
 
@@ -816,7 +816,7 @@ public class ModManager {
                 if (dupKey) continue;
 
                 boolean isBool = isBooleanLike(v);
-                JPatchOption custom = new JPatchOption(sec, k, k, "来自 " + cfgFile.getName() + " [" + sec + "]", true, v, isBool);
+                JPatchOption custom = new JPatchOption(sec, k, k, "Dari " + cfgFile.getName() + " [" + sec + "]", true, v, isBool);
                 custom.value = v;
                 custom.fromKnownCatalog = false;
                 options.add(custom);
@@ -1030,11 +1030,11 @@ public class ModManager {
         File dest = new File(targetDir, name);
         String canonicalTarget = targetDir.getCanonicalPath() + File.separator;
         if (!dest.getCanonicalPath().startsWith(canonicalTarget)) {
-            throw new IOException("非法文件名: " + name);
+            throw new IOException("Nama file tidak valid: " + name);
         }
         File tmp = new File(targetDir, name + ".importing");
         try (InputStream in = ctx.getContentResolver().openInputStream(uri)) {
-            if (in == null) throw new IOException("无法读取所选文件");
+            if (in == null) throw new IOException("Tidak dapat membaca file yang dipilih");
             try (FileOutputStream out = new FileOutputStream(tmp)) {
                 byte[] buf = new byte[8192];
                 int n;
@@ -1049,7 +1049,7 @@ public class ModManager {
         if (dest.exists()) dest.delete();
         if (!tmp.renameTo(dest)) {
             tmp.delete();
-            throw new IOException("保存文件失败: " + name);
+            throw new IOException("Gagal menyimpan file: " + name);
         }
         return dest;
     }
@@ -1079,12 +1079,12 @@ public class ModManager {
             if (start > 0) {
                 int nl = text.indexOf('\n');
                 if (nl >= 0 && nl + 1 < text.length()) {
-                    text = "... (仅显示末尾日志)\n" + text.substring(nl + 1);
+                    text = "... (hanya menampilkan log terakhir)\n" + text.substring(nl + 1);
                 }
             }
             return text;
         } catch (IOException e) {
-            return "读取日志失败: " + e.getMessage();
+            return "Gagal membaca log: " + e.getMessage();
         }
     }
 

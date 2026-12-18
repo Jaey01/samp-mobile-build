@@ -1,55 +1,55 @@
 # SA-MP Mobile
 
-面向 **GTA: San Andreas Android v2.10** 的 Android 原生 SA-MP 联机客户端（Java 启动器 + C++ 原生库 `libSAMPMOBILE.so`），支持 `arm64-v8a` 与 `armeabi-v7a` 双架构构建。
+Client multiplayer SA-MP native Android untuk **GTA: San Andreas Android v2.10** (launcher Java + pustaka native C++ `libSAMPMOBILE.so`), mendukung build dua arsitektur `arm64-v8a` dan `armeabi-v7a`.
 
-> 版权、第三方组件与合规声明请参阅 [NOTICE](NOTICE)。
+> Untuk hak cipta, komponen pihak ketiga, dan pernyataan kepatuhan, lihat [NOTICE](NOTICE).
 
-![启动器主界面](images/4.jpg)
-
----
-
-## 项目简介
-
-本项目基于开源的 Alyn SA-MP Mobile 架构持续演进，完成了 Android 启动器的重写和设计、大量底层崩溃与现代系统兼容性修复、稳定性加固以及多模组加载支持（五合一模组生态），并已通过实机联机验证。如在使用中发现问题，欢迎提交 Issue 反馈。
-
-本项目不定期维护更新，坚持完全开放与透明，不含任何隐藏逻辑或私有功能；仓库内不包含任何游戏资源与商业字体，运行时文件均由用户从个人游戏拷贝中自行提取。欢迎自由构建、修改与 Fork，衍生版本需遵循相同的 **GNU GPL v3.0** 协议开源。
+![Layar utama launcher](images/4.jpg)
 
 ---
 
-## 资源准备
+## Ringkasan Proyek
 
-出于版权合规要求，本仓库仅提供源码与开源依赖。从零构建并运行客户端前，请先准备以下外部资源：
+Proyek ini terus dikembangkan di atas arsitektur open source Alyn SA-MP Mobile. Launcher Android ditulis ulang dan didesain ulang, banyak crash tingkat dasar dan masalah kompatibilitas sistem modern diperbaiki, stabilitas diperkuat, dan dukungan pemuatan banyak mod ditambahkan (ekosistem mod lima-dalam-satu). Semuanya sudah diverifikasi lewat uji multiplayer di perangkat asli. Jika menemukan masalah saat memakainya, silakan kirim Issue.
 
-| 资源 | 说明 | 是否必需 | 放置 / 使用方式 |
+Proyek ini dirawat dan diperbarui secara tidak berkala, tetap sepenuhnya terbuka dan transparan, tanpa logika tersembunyi atau fitur privat. Repositori ini tidak berisi resource game maupun font komersial; semua file runtime diekstrak sendiri oleh pengguna dari salinan game pribadinya. Silakan build, modifikasi, dan Fork dengan bebas; versi turunan wajib dirilis open source dengan lisensi **GNU GPL v3.0** yang sama.
+
+---
+
+## Persiapan Resource
+
+Demi kepatuhan hak cipta, repositori ini hanya menyediakan kode sumber dan dependensi open source. Sebelum membangun dan menjalankan client dari nol, siapkan resource eksternal berikut:
+
+| Resource | Keterangan | Wajib? | Cara menaruh / memakai |
 |---|---|---|---|
-| **GTA:SA Android v2.10 安装包** | 提取 `libGTASA.so`、`libImmEmulatorJ.so` 及轻量 APK 资产（支持标准 ~26 MB APK、Split APK 及 2 GB+ 整合 APK，脚本会自动跳过大资源） | 编译 APK 必需 | 安装到手机后执行 `prepare_gtasa.py --from-adb`（推荐），或放进 `dist/` 用 `--apk` 提取 |
-| **GTA:SA Android v2.10 游戏数据** | 提供 ~2.4 GB 单机基础地图、模型、动画与贴图（普通 ~26 MB APK 不含此数据，需配 `.obb`；`.xapk`/`.apks` 先解压） | 构建数据包必需 | 将 `main`/`patch` `.obb`（或 2 GB+ 完整 `.apk`）直接放入根目录 `dist/`，脚本按 `main` → `patch` 自动识别 |
-| **PC 版 GTA:SA + SA-MP 0.3.7** | 提供 `SAMP.img`、`SAMP.ide`、`SAMPCOL.img` 与 PC TextDraw 贴图（无需第三方手机整合包） | 构建数据包必需 | 执行 `build_gamedata.py` 时通过 `--pc-samp` 指定本机安装目录 |
-| **开源中文字体**（如 Noto Sans SC） | 生成 `SAMP/fonts/chinese.ttf` 以支持中文显示 | 可选（中文服推荐） | 放入 `dist/` 并命名为含 `font` 的字体文件（支持 `.ttf` / `.ttc` / `.otf`），省略则回退为自带 Roboto |
+| **Paket instalasi GTA:SA Android v2.10** | Mengekstrak `libGTASA.so`, `libImmEmulatorJ.so`, dan aset APK ringan (mendukung APK standar ~26 MB, Split APK, dan APK gabungan 2 GB+; skrip otomatis melewati resource besar) | Wajib untuk compile APK | Setelah dipasang di ponsel, jalankan `prepare_gtasa.py --from-adb` (disarankan), atau taruh di `dist/` lalu ekstrak dengan `--apk` |
+| **Data game GTA:SA Android v2.10** | Menyediakan peta dasar, model, animasi, dan tekstur single player sekitar 2,4 GB (APK biasa ~26 MB tidak berisi data ini, perlu `.obb`; `.xapk`/`.apks` diekstrak dulu) | Wajib untuk membuat paket data | Taruh `.obb` `main`/`patch` (atau `.apk` lengkap 2 GB+) langsung di `dist/` di direktori root; skrip mengenali otomatis urutan `main` → `patch` |
+| **GTA:SA PC + SA-MP 0.3.7** | Menyediakan `SAMP.img`, `SAMP.ide`, `SAMPCOL.img`, dan tekstur TextDraw PC (tidak perlu paket gabungan mobile pihak ketiga) | Wajib untuk membuat paket data | Saat menjalankan `build_gamedata.py`, tentukan direktori instalasi di komputer dengan `--pc-samp` |
+| **Font Mandarin open source** (misalnya Noto Sans SC) | Menghasilkan `SAMP/fonts/chinese.ttf` agar teks Mandarin tampil | Opsional (disarankan untuk server Mandarin) | Taruh di `dist/` dengan nama file yang mengandung `font` (mendukung `.ttf` / `.ttc` / `.otf`); jika dilewati, otomatis memakai Roboto bawaan |
 
-> **关于 GTA:SA Android v2.10 的说明：**
-> - Google Play 现已更新至 v2.11+，底层内存布局与本客户端不兼容，请务必使用 **v2.10**。
-> - `tools/prepare_gtasa.py` 会自动识别并剥离常见 v2.10 补丁包中的 Fastman92 注入（`libFastman92pluginLoader.so`），还原原版 `JNI_OnLoad`/`JNI_OnUnload`。
-> - 若安装包仅含 64 位 `arm64-v8a`（缺少 32 位 `armeabi-v7a`），现代 64 位手机仍可直接编译运行，构建校验仅作提示不会拦截。
+> **Catatan tentang GTA:SA Android v2.10:**
+> - Google Play kini sudah diperbarui ke v2.11+, tata letak memori dasarnya tidak kompatibel dengan client ini, jadi pastikan memakai **v2.10**.
+> - `tools/prepare_gtasa.py` otomatis mengenali dan membuang injeksi Fastman92 (`libFastman92pluginLoader.so`) pada paket patch v2.10 yang umum, lalu memulihkan `JNI_OnLoad`/`JNI_OnUnload` asli.
+> - Jika paket instalasi hanya berisi `arm64-v8a` 64-bit (tanpa `armeabi-v7a` 32-bit), ponsel 64-bit modern tetap bisa langsung compile dan jalan; pemeriksaan build hanya memberi peringatan dan tidak memblokir.
 
 ---
 
-## 编译环境
+## Lingkungan Kompilasi
 
-| 工具 / 组件 | 版本要求 | 说明 |
+| Alat / Komponen | Versi yang dibutuhkan | Keterangan |
 |---|---|---|
-| **JDK** | **17 – 21**（推荐 JDK 21） | Gradle 8.13 不支持 JDK 25+（会报 `major version 69`） |
-| **Android SDK** | `compileSdk 35` / `targetSdk 35` / `minSdk 24` | 需安装 Platform 35 与 Build-Tools 35 |
-| **Android NDK** | **`25.1.8937393`** | 已在 `app/build.gradle` 中固定 |
-| **CMake** | **`3.22.1`**（或兼容版本） | 可通过 Android Studio SDK Manager 安装 |
-| **Gradle** | **8.13**（仓库自带 Wrapper） | 无需全局安装 |
-| **Python 3** | 3.10+ | 运行 `tools/` 脚本；`build_gamedata.py` 需安装 `numpy` |
+| **JDK** | **17 – 21** (disarankan JDK 21) | Gradle 8.13 tidak mendukung JDK 25+ (akan muncul error `major version 69`) |
+| **Android SDK** | `compileSdk 35` / `targetSdk 35` / `minSdk 24` | Perlu memasang Platform 35 dan Build-Tools 35 |
+| **Android NDK** | **`25.1.8937393`** | Sudah dikunci di `app/build.gradle` |
+| **CMake** | **`3.22.1`** (atau versi kompatibel) | Bisa dipasang lewat Android Studio SDK Manager |
+| **Gradle** | **8.13** (Wrapper sudah ada di repositori) | Tidak perlu dipasang global |
+| **Python 3** | 3.10+ | Untuk menjalankan skrip di `tools/`; `build_gamedata.py` membutuhkan `numpy` |
 
 ---
 
-## 构建与部署流程
+## Alur Build dan Deploy
 
-### 1. 克隆仓库并配置 `local.properties`
+### 1. Clone repositori dan atur `local.properties`
 
 ```bash
 git clone https://github.com/XiaoNiaoa/samp-mobile.git
@@ -57,7 +57,7 @@ cd samp-mobile
 cp local.properties.example local.properties
 ```
 
-在 `local.properties` 中填入本机 Android SDK 路径（用 Android Studio 打开工程会自动生成）：
+Isi path Android SDK di komputer pada `local.properties` (dibuat otomatis saat proyek dibuka dengan Android Studio):
 
 ```properties
 # Windows
@@ -67,27 +67,27 @@ sdk.dir=C\:\\Users\\<YourUser>\\AppData\\Local\\Android\\Sdk
 # sdk.dir=/Users/<YourUser>/Library/Android/sdk
 ```
 
-### 2. 提取 GTA:SA v2.10 运行时文件
+### 2. Ekstrak file runtime GTA:SA v2.10
 
-先在手机上安装好 GTA:SA v2.10 APK（无需导入单机数据包，`data`/`obb` 为空即可），再运行脚本提取（目标路径已加入 `.gitignore`，每次提取自动清理旧资产并自动净化 Fastman92 注入）：
+Pasang APK GTA:SA v2.10 di ponsel terlebih dahulu (tidak perlu mengimpor paket data single player, `data`/`obb` boleh kosong), lalu jalankan skrip untuk mengekstrak (path tujuan sudah masuk `.gitignore`; setiap ekstraksi otomatis membersihkan aset lama dan menghapus injeksi Fastman92):
 
 ```bash
-# 方式 A（推荐）：连接 ADB 直接从手机提取
+# Cara A (disarankan): sambungkan ADB dan ekstrak langsung dari ponsel
 python tools/prepare_gtasa.py --from-adb
 
-# 方式 B：从本地 APK 或 Split-APK 目录提取
+# Cara B: ekstrak dari direktori APK atau Split-APK lokal
 python tools/prepare_gtasa.py --apk dist/gtasa_2.10.apk
 
-# 清理本地提取的专有文件
+# Bersihkan file milik pihak lain yang diekstrak ke lokal
 python tools/prepare_gtasa.py --clean
 ```
 
-### 3. 编译 APK
+### 3. Compile APK
 
-Debug 包无需签名配置或 `google-services.json`，产物输出至 `app/build/outputs/apk/debug/samp.apk`：
+Paket Debug tidak membutuhkan konfigurasi signing atau `google-services.json`, hasilnya ada di `app/build/outputs/apk/debug/samp.apk`:
 
 ```powershell
-# Windows (PowerShell) — 若默认 JDK >= 25，先指定 JDK 17–21
+# Windows (PowerShell) — jika JDK default >= 25, tentukan dulu JDK 17–21
 # $env:JAVA_HOME = "C:\Path\To\jdk-21"
 .\gradlew.bat assembleDebug
 ```
@@ -103,76 +103,76 @@ gradlew.bat assembleDebug
 ./gradlew assembleDebug
 ```
 
-> 仅做源码/C++ 干跑编译检查（未提取 GTA:SA 文件）时可加 `-PskipGtasaCheck=true`。
+> Jika hanya melakukan pengecekan compile kode sumber/C++ tanpa menjalankan sungguhan (file GTA:SA belum diekstrak), tambahkan `-PskipGtasaCheck=true`.
 >
-> - **Release 签名（可选）**：在 `local.properties` 或环境变量中配置 `SAMP_STORE_FILE`、`SAMP_STORE_PASSWORD`、`SAMP_KEY_ALIAS`、`SAMP_KEY_PASSWORD` 后执行 `./gradlew assembleRelease`（切勿提交密钥文件）。
-> - **Firebase Crashlytics（可选）**：参考 `app/google-services.json.example` 放置 `app/google-services.json` 即可自动启用，默认关闭。
+> - **Signing Release (opsional)**: atur `SAMP_STORE_FILE`, `SAMP_STORE_PASSWORD`, `SAMP_KEY_ALIAS`, `SAMP_KEY_PASSWORD` di `local.properties` atau variabel lingkungan, lalu jalankan `./gradlew assembleRelease` (jangan pernah meng-commit file keystore).
+> - **Firebase Crashlytics (opsional)**: ikuti `app/google-services.json.example` dan taruh `app/google-services.json`, maka otomatis aktif; default nonaktif.
 
-### 4. 生成数据包（`.zip`）并在启动器一键导入
+### 4. Buat paket data (`.zip`) dan impor sekali ketuk di launcher
 
-1. 将 GTA:SA v2.10 的 `main`/`patch` `.obb`（或 2 GB+ 完整 `.apk`）放入仓库根目录 `dist/`；
-2. （可选）将中文字体（如 `font.ttf` / `font.ttc` / `font.otf`）放入 `dist/`；
-3. 指定已安装 **SA-MP 0.3.7** 的 PC 版 GTA:SA 目录，执行一条命令即可自动生成 `dist/gamedata.zip`：
+1. Taruh `.obb` `main`/`patch` GTA:SA v2.10 (atau `.apk` lengkap 2 GB+) di `dist/` pada direktori root repositori;
+2. (Opsional) taruh font Mandarin (misalnya `font.ttf` / `font.ttc` / `font.otf`) di `dist/`;
+3. Tentukan direktori GTA:SA PC yang sudah terpasang **SA-MP 0.3.7**, lalu jalankan satu perintah untuk membuat `dist/gamedata.zip` secara otomatis:
 
 ```bash
 python tools/build_gamedata.py --pc-samp "D:\Program Files (x86)\Rockstar Games\GTA San Andreas"
 ```
 
-> 可选参数：`--gtasa`（手动指定 OBB/APK 路径）、`--cjk-font`（手动指定字体）、`--out`（默认 `dist/gamedata.zip`，传目录路径则输出散文件夹）、`--keep-audio`（保留完整音频）、`--scm-dir`（替换脚本）。
+> Parameter opsional: `--gtasa` (tentukan path OBB/APK manual), `--cjk-font` (tentukan font manual), `--out` (default `dist/gamedata.zip`; jika diisi path direktori, hasilnya berupa folder terpisah), `--keep-audio` (pertahankan audio lengkap), `--scm-dir` (ganti skrip).
 
-**手机端一键导入：**
-1. 将 `dist/gamedata.zip` 复制到手机任意目录（如 `Download/`），无需手动操作 `Android/data/`；
-2. 安装并打开 `SA-MP Mobile`，在 **设置 → 联机 → 一键导入 .zip**（或点击进服时按弹窗提示）选择该文件；
-3. 启动器会自动流式解压至自身 `files/` 目录，同时保留已有 `settings.json` 与服务器列表，彻底规避 Android 14 目录权限与层级错位问题。
+**Impor sekali ketuk di ponsel:**
+1. Salin `dist/gamedata.zip` ke direktori mana pun di ponsel (misalnya `Download/`), tidak perlu mengutak-atik `Android/data/` secara manual;
+2. Pasang dan buka `SA-MP Mobile`, lalu di **Pengaturan → Multiplayer → Impor .zip Sekali Ketuk** (atau ikuti popup saat masuk server) pilih file tersebut;
+3. Launcher otomatis mengekstrak secara streaming ke direktori `files/` miliknya sendiri, sambil mempertahankan `settings.json` dan daftar server yang sudah ada, sehingga sepenuhnya menghindari masalah izin direktori dan salah tingkat folder di Android 14.
 
-### 5. 自定义启动器背景（可选）
+### 5. Latar belakang launcher kustom (opsional)
 
-把一张横向图片命名为 `launcher_backdrop.jpg`（`.png` / `.webp` 亦可）放进 `app/src/main/res/drawable-nodpi/` 后重新编译，即替换默认渐变背景；删除该文件即恢复默认。
+Beri nama `launcher_backdrop.jpg` (`.png` / `.webp` juga bisa) pada sebuah gambar landscape, taruh di `app/src/main/res/drawable-nodpi/`, lalu compile ulang untuk mengganti latar gradasi default; hapus file tersebut untuk kembali ke default.
 
-- 建议尺寸 **2400×1080**（20:9），其他比例按居中裁切铺满；画面最左侧约 1/10 会被导航栏盖住，主体别放在那里。
-- 文件名必须全小写且只留一份（同目录不能同时存在两种扩展名）。
-- 图片上方叠有一层压暗遮罩与半透明面板以保证文字可读，透明度在 `res/values/colors.xml` 的 `ui_backdrop_scrim`（遮罩）与 `ui_glass`（面板）调整。
+- Ukuran yang disarankan **2400×1080** (20:9); rasio lain dipotong dari tengah hingga memenuhi layar. Sekitar 1/10 bagian paling kiri tertutup bar navigasi, jadi jangan taruh objek utama di sana.
+- Nama file harus huruf kecil semua dan hanya satu salinan (dalam satu direktori tidak boleh ada dua ekstensi sekaligus).
+- Di atas gambar ditumpuk lapisan gelap dan panel semi-transparan agar teks tetap terbaca; transparansinya diatur di `res/values/colors.xml` pada `ui_backdrop_scrim` (lapisan gelap) dan `ui_glass` (panel).
 
 ---
 
-## 本地自动校验与测试
+## Validasi dan Pengujian Otomatis Lokal
 
-不依赖真机或模拟器即可执行以下验证：
+Validasi berikut bisa dijalankan tanpa perangkat asli atau emulator:
 
-- **双 ABI 编译期布局守卫**：`app/src/main/cpp/SAMPMOBILE/AbiGuards.cpp` 在编译 `arm64-v8a` / `armeabi-v7a` 时校验指针宽度、RakNet 类型、SA-MP 同步包大小及 GTA:SA 核心引擎结构体布局。
-- **JUnit 单元测试**：`./gradlew testDebugUnitTest`
-- **跨平台静态与产物自检**（仅依赖 Python 3 标准库）：
+- **Penjaga tata letak saat kompilasi dual ABI**: `app/src/main/cpp/SAMPMOBILE/AbiGuards.cpp` memverifikasi lebar pointer, tipe RakNet, ukuran paket sinkronisasi SA-MP, dan tata letak struct engine inti GTA:SA saat mengompilasi `arm64-v8a` / `armeabi-v7a`.
+- **Unit test JUnit**: `./gradlew testDebugUnitTest`
+- **Pemeriksaan statis dan artefak lintas platform** (hanya butuh pustaka standar Python 3):
 
   ```bash
-  # 校验开源仓库状态
+  # Periksa status repositori open source
   python tools/selfcheck.py
 
-  # 校验完整提取与双 ABI 打包产物
+  # Periksa ekstraksi lengkap dan hasil paket dual ABI
   python tools/selfcheck.py --require-gtasa --require-apk
   ```
 
 ---
 
-## 界面预览
+## Pratinjau Antarmuka
 
-![模组与补丁管理](images/1.jpg)
+![Manajemen mod dan patch](images/1.jpg)
 
-![游戏设置与自定义主题](images/2.jpg)
+![Pengaturan game dan tema kustom](images/2.jpg)
 
-![截图库与实机画面](images/3.jpg)
-
----
-
-## 常见问题
-
-- **报错 `Unsupported class file major version 69`**：当前 `JAVA_HOME` 为 JDK 25+，请切换至 JDK 17–21 后重新构建。
-- **Android 14+ 加载 AML / MonetLoader 异常**：请保留 `app/build.gradle` 中的 `useLegacyPackaging = true` 与 `AndroidManifest.xml` 中的 `android:allowNativeHeapPointerTagging="false"`。
-- **首次拉取 Gradle 依赖较慢**：`settings.gradle` 已在官方源后配置镜像回退。
+![Galeri tangkapan layar dan tampilan di perangkat asli](images/3.jpg)
 
 ---
 
-## 许可证与免责声明
+## Pertanyaan Umum
 
-本项目原始及修改代码采用 **GNU General Public License v3.0** 开源发布，协议全文见 [LICENSE](LICENSE)，第三方组件许可证清单见 [third_party/licenses/THIRD_PARTY_NOTICES.md](third_party/licenses/THIRD_PARTY_NOTICES.md)。
+- **Error `Unsupported class file major version 69`**: `JAVA_HOME` saat ini adalah JDK 25+, ganti ke JDK 17–21 lalu build ulang.
+- **AML / MonetLoader gagal dimuat di Android 14+**: pertahankan `useLegacyPackaging = true` di `app/build.gradle` dan `android:allowNativeHeapPointerTagging="false"` di `AndroidManifest.xml`.
+- **Mengunduh dependensi Gradle pertama kali lambat**: `settings.gradle` sudah dikonfigurasi dengan fallback mirror setelah sumber resmi.
 
-本项目基于开源的 Alyn SA-MP Mobile 架构继续开发，保留原有文件归属声明。本项目与 Rockstar Games、Take-Two Interactive 或 SA-MP 官方团队无任何关联，不分发任何 Rockstar 专有二进制、游戏数据包或商业字体，详情见 [NOTICE](NOTICE)。
+---
+
+## Lisensi dan Disclaimer
+
+Kode asli maupun hasil modifikasi proyek ini dirilis open source dengan **GNU General Public License v3.0**; teks lengkap lisensi ada di [LICENSE](LICENSE), dan daftar lisensi komponen pihak ketiga ada di [third_party/licenses/THIRD_PARTY_NOTICES.md](third_party/licenses/THIRD_PARTY_NOTICES.md).
+
+Proyek ini dikembangkan lanjut dari arsitektur open source Alyn SA-MP Mobile dengan mempertahankan pernyataan kepemilikan file aslinya. Proyek ini tidak berafiliasi dengan Rockstar Games, Take-Two Interactive, maupun tim resmi SA-MP, dan tidak mendistribusikan binary milik Rockstar, paket data game, atau font komersial. Detailnya ada di [NOTICE](NOTICE).

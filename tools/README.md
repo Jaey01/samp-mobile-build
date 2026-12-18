@@ -1,9 +1,9 @@
 # tools/
 
-项目构建准备、数据包打包与自动自检脚本目录。
+Direktori skrip persiapan build proyek, pengemasan paket data, dan pemeriksaan mandiri otomatis.
 
-| 脚本 | 用途 |
+| Skrip | Kegunaan |
 |---|---|
-| `prepare_gtasa.py` | 构建前从已安装 GTA:SA v2.10 的 ADB 设备（`--from-adb`，推荐）或本地 APK/Split-APK（`--apk`）提取 `libGTASA.so`、`libImmEmulatorJ.so` 与轻量 APK 资产到本地（已 `.gitignore`），自动跳过大体积 OBB 目录并自动剥离 Fastman92 补丁注入，支持 `--clean` 一键清除 |
-| `selfcheck.py` | 零设备跨平台自动自检脚本（Python 3 标准库），校验合规与许可证文件、构建/Manifest 底线、反回归红线、JNI 导出对齐、双 ABI `jniLibs` ELF 头、资产完整性、路径卫生与 APK 产物结构（可选 `--require-gtasa` / `--require-apk`） |
-| `build_gamedata.py` | 仅需官方 GTA:SA Android 2.10（`--gtasa`）与官方 PC GTA:SA + SA-MP 0.3.7（`--pc-samp`），全自动拆分转换并打包为单个 `gamedata.zip`（可直接交由启动器一键导入，含带 Mipmap/大小写别名的 `texdb/samp/`、`samp_extra/`、开源字体与纯净空白 `main.scm`） |
+| `prepare_gtasa.py` | Sebelum build, mengekstrak `libGTASA.so`, `libImmEmulatorJ.so`, dan aset APK ringan ke lokal (sudah di `.gitignore`) dari perangkat ADB yang sudah terpasang GTA:SA v2.10 (`--from-adb`, disarankan) atau APK/Split-APK lokal (`--apk`); otomatis melewati direktori OBB berukuran besar dan membuang injeksi patch Fastman92; mendukung `--clean` untuk membersihkan sekali jalan |
+| `selfcheck.py` | Skrip pemeriksaan mandiri otomatis lintas platform tanpa perangkat (pustaka standar Python 3); memeriksa file kepatuhan dan lisensi, batas minimum build/Manifest, garis merah anti-regresi, keselarasan ekspor JNI, header ELF `jniLibs` dual ABI, kelengkapan aset, kebersihan path, dan struktur hasil APK (opsional `--require-gtasa` / `--require-apk`) |
+| `build_gamedata.py` | Hanya butuh GTA:SA Android 2.10 resmi (`--gtasa`) dan GTA:SA PC + SA-MP 0.3.7 resmi (`--pc-samp`); memecah, mengonversi, dan mengemas semuanya secara otomatis menjadi satu `gamedata.zip` (bisa langsung diimpor sekali ketuk oleh launcher, berisi `texdb/samp/` dengan Mipmap/alias huruf besar-kecil, `samp_extra/`, font open source, dan `main.scm` kosong bersih) |

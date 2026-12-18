@@ -185,7 +185,7 @@ void UI::drawList()
 	if (pNetGame && pNetGame->GetTextDrawPool()) pNetGame->GetTextDrawPool()->DrawImGui(renderer());
 	if (pGame) pGame->DrawImGuiGameText(renderer());
 
-	// Custom crosshair styles (1=精简十字, 2=中心圆点, 3=十字加圆点)
+	// Custom crosshair styles (1=silang ringkas, 2=titik tengah, 3=silang dan titik)
 	int chStyle = Settings::crosshairStyle();
 	if (chStyle >= 1 && chStyle <= 3 && pGame && pGame->FindPlayerPed()) {
 		CPlayerPed* pPed = pGame->FindPlayerPed();

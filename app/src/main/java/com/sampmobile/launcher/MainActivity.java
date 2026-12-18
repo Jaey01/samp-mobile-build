@@ -138,15 +138,15 @@ public class MainActivity extends AppCompatActivity implements LauncherThemeMana
         if (isFinishing() || isDestroyed()) {
             return false;
         }
-        StringBuilder msg = new StringBuilder("未检测到完整游戏数据包（缺少 ");
-        msg.append(String.join("、", missing));
-        msg.append("）。\n\n请先使用 tools/build_gamedata.py 生成 gamedata.zip 传到手机任意位置，然后点击下方一键导入。");
+        StringBuilder msg = new StringBuilder("Paket data game tidak lengkap (kurang: ");
+        msg.append(String.join(", ", missing));
+        msg.append(").\n\nBuat gamedata.zip dengan tools/build_gamedata.py, pindahkan ke lokasi mana pun di ponsel, lalu ketuk tombol impor sekali ketuk di bawah.");
         new AlertDialog.Builder(this)
-                .setTitle("缺少游戏数据包")
+                .setTitle("Paket data game tidak ada")
                 .setMessage(msg.toString())
-                .setPositiveButton("一键导入 .zip", (d, w) ->
+                .setPositiveButton("Impor .zip Sekali Ketuk", (d, w) ->
                         gameDataZipPicker.launch(new String[]{"application/zip", "application/octet-stream", "*/*"}))
-                .setNegativeButton("取消", null)
+                .setNegativeButton("Batal", null)
                 .show();
         return false;
     }

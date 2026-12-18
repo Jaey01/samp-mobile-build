@@ -16,7 +16,7 @@
         android:orientation="vertical"
         android:padding="@dimen/_12sdp">
 
-        <!-- 卡片：音量与电台 -->
+        <!-- Kartu: volume dan radio -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -27,7 +27,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="游戏音量与车载电台"
+                android:text="Volume Game dan Radio Mobil"
                 android:textColor="@color/launcher_accent"
                 android:textSize="@dimen/_9ssp"
                 android:textStyle="bold" />
@@ -37,11 +37,11 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/_2sdp"
                 android:layout_marginBottom="@dimen/_6sdp"
-                android:text="调节环境音效、车载广播音乐音量与自动调频开关"
+                android:text="Atur volume efek suara lingkungan, musik radio mobil, dan saklar pindah stasiun otomatis"
                 android:textColor="@color/launcher_text_dim"
                 android:textSize="@dimen/_7ssp" />
 
-            <!-- 游戏音效音量 -->
+            <!-- Volume efek suara game -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -59,7 +59,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="游戏音效音量"
+                        android:text="Volume Efek Suara Game"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -68,7 +68,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="控制引擎轰鸣、枪械射击、脚步与环境声大小"
+                        android:text="Atur keras suara mesin, tembakan, langkah kaki, dan suara lingkungan"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -99,7 +99,7 @@
                 android:layout_marginTop="@dimen/_4sdp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 音乐与电台音量 -->
+            <!-- Volume musik dan radio -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -117,7 +117,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="音乐与电台音量"
+                        android:text="Volume Musik dan Radio"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -126,7 +126,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="控制车载广播电台、室内背景音乐与提示配乐大小"
+                        android:text="Atur keras radio mobil, musik latar dalam ruangan, dan musik notifikasi"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -157,7 +157,7 @@
                 android:layout_marginTop="@dimen/_4sdp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 默认车载电台 (FEA_RSS) -->
+            <!-- Radio mobil default (FEA_RSS) -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -175,7 +175,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="默认车载广播电台"
+                        android:text="Stasiun Radio Mobil Default"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -184,7 +184,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="原版单机车载电台偏好频道（需完整电台音频包支持）"
+                        android:text="Stasiun radio mobil favorit versi single player asli (butuh paket audio radio lengkap)"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -201,7 +201,7 @@
                 android:layout_marginTop="@dimen/_4sdp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 车载电台自动调频 -->
+            <!-- Pindah stasiun radio mobil otomatis -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -219,7 +219,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="车载电台自动调频"
+                        android:text="Pindah Stasiun Radio Otomatis"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -228,7 +228,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="进入载具时自动调至该车型默认的广播电台频道"
+                        android:text="Otomatis pindah ke stasiun radio default model kendaraan saat naik kendaraan"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -242,7 +242,7 @@
             </LinearLayout>
         </LinearLayout>
 
-        <!-- 卡片：联机语音 -->
+        <!-- Kartu: voice chat multiplayer -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -254,7 +254,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="多人语音通信"
+                android:text="Komunikasi Suara Multiplayer"
                 android:textColor="@color/launcher_accent"
                 android:textSize="@dimen/_9ssp"
                 android:textStyle="bold" />
@@ -276,7 +276,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="游戏内语音聊天"
+                        android:text="Voice Chat di Dalam Game"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -285,7 +285,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="在安装了语音插件的服务器中启用实时语音收发功能"
+                        android:text="Aktifkan kirim-terima suara real-time di server yang memasang plugin suara"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -304,7 +304,7 @@
                 android:layout_marginTop="@dimen/_4sdp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 语音接收音量 -->
+            <!-- Volume penerimaan suara -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -322,7 +322,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="玩家语音接收音量"
+                        android:text="Volume Suara Pemain Lain"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -331,7 +331,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="调节其他玩家说话时的语音播放响度"
+                        android:text="Atur keras suara saat pemain lain berbicara"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -362,7 +362,7 @@
                 android:layout_marginTop="@dimen/_4sdp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 启用麦克风发言 -->
+            <!-- Aktifkan bicara mikrofon -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -380,7 +380,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="启用麦克风发言与屏幕按钮"
+                        android:text="Aktifkan Bicara Mikrofon dan Tombol Layar"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -389,7 +389,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="开启后在游戏右侧显示麦克风按钮，关闭则仅听别人说话不发声"
+                        android:text="Jika aktif, tombol mikrofon ditampilkan di sisi kanan game; jika mati, kamu hanya mendengar tanpa bisa bicara"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -407,7 +407,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 麦克风输入增益 -->
+            <!-- Gain input mikrofon -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -425,7 +425,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="麦克风录音音量与增益"
+                        android:text="Volume dan Gain Rekaman Mikrofon"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -434,7 +434,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="调节自己说话发送给其他玩家的麦克风灵敏度与响度"
+                        android:text="Atur sensitivitas dan keras mikrofon saat suaramu dikirim ke pemain lain"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -465,7 +465,7 @@
                 android:layout_marginTop="@dimen/_4sdp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 麦克风操作触发方式 -->
+            <!-- Cara pemicu mikrofon -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -483,7 +483,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="麦克风操作触发方式"
+                        android:text="Cara Mengaktifkan Mikrofon"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -492,7 +492,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="选择长按麦克风图标说话（松手即停）或点击切换自由麦"
+                        android:text="Pilih tahan ikon mikrofon untuk bicara (lepas untuk berhenti) atau ketuk untuk ganti mode mic bebas"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -508,7 +508,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 麦克风按钮大小 -->
+            <!-- Ukuran tombol mikrofon -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -526,7 +526,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="屏幕麦克风按钮大小"
+                        android:text="Ukuran Tombol Mikrofon di Layar"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -535,7 +535,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="缩放游戏画面右侧的语音麦克风悬浮图标尺寸"
+                        android:text="Atur ukuran ikon mikrofon melayang di sisi kanan layar game"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -566,7 +566,7 @@
                 android:layout_marginTop="@dimen/_4sdp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 显示正在说话玩家列表 -->
+            <!-- Tampilkan daftar pemain yang sedang bicara -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -584,7 +584,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="显示正在说话玩家提示"
+                        android:text="Tampilkan Notifikasi Pemain yang Sedang Bicara"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -593,7 +593,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="当附近有其他玩家开麦说话时在画面中显示喇叭图标与提示"
+                        android:text="Tampilkan ikon speaker dan notifikasi di layar saat pemain di dekat sedang bicara"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -611,7 +611,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 语音自动音量均衡 -->
+            <!-- Penyeimbang volume suara otomatis -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -629,7 +629,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="语音自动音量均衡"
+                        android:text="Penyeimbang Volume Suara Otomatis"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -638,7 +638,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="自动压制过大的爆麦杂音并放大微弱人声，使不同玩家声音均衡"
+                        android:text="Otomatis menekan noise mic yang terlalu keras dan memperkuat suara lemah agar suara antar pemain seimbang"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -656,7 +656,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 环境噪音过滤 -->
+            <!-- Filter noise lingkungan -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -674,7 +674,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="人声环境降噪过滤"
+                        android:text="Filter Peredam Noise Lingkungan"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -683,7 +683,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="启用高通音频滤波器削弱风声与低频电流底噪，让人声更清晰"
+                        android:text="Aktifkan filter audio high-pass untuk mengurangi suara angin dan dengung frekuensi rendah agar suara lebih jernih"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>

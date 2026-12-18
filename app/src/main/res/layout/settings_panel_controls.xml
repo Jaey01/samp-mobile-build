@@ -16,7 +16,7 @@
         android:orientation="vertical"
         android:padding="@dimen/_12sdp">
 
-        <!-- 卡片：自定义触控按键位置 (Change Button Position) -->
+        <!-- Kartu: posisi tombol sentuh kustom (Change Button Position) -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -29,7 +29,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:tag="theme_accent_text"
-                android:text="自定义游戏按键位置与大小"
+                android:text="Posisi dan Ukuran Tombol Game Kustom"
                 android:textColor="@color/launcher_accent"
                 android:textSize="@dimen/_9ssp"
                 android:textStyle="bold" />
@@ -38,7 +38,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/_2sdp"
-                android:text="调用 GTA:SA 原生按键位置编辑器（Change Button Position），支持在游戏内自由拖拽移动、双指缩放步行与载具按键（游戏内也可随时点击底部快捷面板 HUD 键或输入 /hudedit 打开）"
+                android:text="Memanggil editor posisi tombol native GTA:SA (Change Button Position), mendukung seret bebas dan cubit dua jari untuk mengubah ukuran tombol jalan kaki dan kendaraan (di dalam game juga bisa dibuka lewat tombol HUD di panel pintasan bawah atau ketik /hudedit)"
                 android:textColor="@color/launcher_text_dim"
                 android:textSize="@dimen/_7ssp" />
 
@@ -57,7 +57,7 @@
                     android:background="@drawable/launcher_btn_primary"
                     android:gravity="center"
                     android:tag="theme_accent_bg"
-                    android:text="进入游戏时自动打开按键位置调整"
+                    android:text="Buka pengaturan posisi tombol otomatis saat masuk game"
                     android:textColor="@color/launcher_on_accent"
                     android:textSize="@dimen/_8ssp"
                     android:textStyle="bold" />
@@ -69,14 +69,14 @@
                     android:background="@drawable/launcher_btn_outline"
                     android:gravity="center"
                     android:paddingHorizontal="@dimen/_12sdp"
-                    android:text="恢复默认按键位置"
+                    android:text="Kembalikan Posisi Tombol Default"
                     android:textColor="@color/launcher_text"
                     android:textSize="@dimen/_8ssp"
                     android:textStyle="bold" />
             </LinearLayout>
         </LinearLayout>
 
-        <!-- 卡片：步战、摇杆与瞄准 -->
+        <!-- Kartu: bertarung jalan kaki, joystick, dan bidik -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -87,7 +87,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="步战操控与瞄准"
+                android:text="Kontrol dan Bidik Saat Bertarung"
                 android:textColor="@color/launcher_accent"
                 android:textSize="@dimen/_9ssp"
                 android:textStyle="bold" />
@@ -97,11 +97,11 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/_2sdp"
                 android:layout_marginBottom="@dimen/_6sdp"
-                android:text="调整左侧移动摇杆尺寸、自动翻越障碍物以及持枪瞄准模式"
+                android:text="Atur ukuran joystick gerak di kiri, lompat rintangan otomatis, dan mode bidik saat memegang senjata"
                 android:textColor="@color/launcher_text_dim"
                 android:textSize="@dimen/_7ssp" />
 
-            <!-- 虚拟摇杆大小 -->
+            <!-- Ukuran joystick virtual -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -119,7 +119,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="虚拟摇杆大小"
+                        android:text="Ukuran Joystick Virtual"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -128,7 +128,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="缩放虚拟摇杆图标与推杆行程半径（50% 至 150%）"
+                        android:text="Ubah ukuran ikon joystick virtual dan radius gerak tuasnya (50% hingga 150%)"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -159,7 +159,7 @@
                 android:layout_marginTop="@dimen/_4sdp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 射击按键触发阈值 (MOB_BTH) -->
+            <!-- Ambang pemicu tombol tembak (MOB_BTH) -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -177,7 +177,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="射击按键响应灵敏度"
+                        android:text="Sensitivitas Respons Tombol Tembak"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -186,7 +186,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="原版单机开火键判定阈值，调节按压开火与划动准星的区分度"
+                        android:text="Ambang penilaian tombol tembak versi single player asli, mengatur pembedaan antara menekan untuk menembak dan menggeser crosshair"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -217,7 +217,7 @@
                 android:layout_marginTop="@dimen/_4sdp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 自动攀爬障碍物 -->
+            <!-- Panjat rintangan otomatis -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -235,7 +235,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="自动攀爬障碍物"
+                        android:text="Panjat Rintangan Otomatis"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -244,7 +244,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="推摇杆贴近矮墙时自动翻越，关闭后仅在点击跳跃键时攀爬"
+                        android:text="Dorong joystick ke dekat tembok rendah untuk melompatinya otomatis; jika mati, memanjat hanya saat tombol lompat diketuk"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -262,7 +262,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 武器瞄准方式 -->
+            <!-- Mode bidik senjata -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -280,7 +280,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="武器瞄准方式"
+                        android:text="Mode Bidik Senjata"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -289,7 +289,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="锁定辅助会自动吸附附近目标，自由准星为纯手动瞄准"
+                        android:text="Bantuan bidik otomatis menempel ke target di dekat, bidik bebas sepenuhnya manual"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -301,7 +301,7 @@
             </LinearLayout>
         </LinearLayout>
 
-        <!-- 卡片：载具驾驶与触控方式 -->
+        <!-- Kartu: mengemudi kendaraan dan cara sentuh -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -313,7 +313,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="载具驾驶与触控反馈"
+                android:text="Umpan Balik Kemudi Kendaraan dan Sentuhan"
                 android:textColor="@color/launcher_accent"
                 android:textSize="@dimen/_9ssp"
                 android:textStyle="bold" />
@@ -323,11 +323,11 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/_2sdp"
                 android:layout_marginBottom="@dimen/_6sdp"
-                android:text="选择习惯的汽车方向盘操控方式、按键布局、体感与震动反馈"
+                android:text="Pilih cara kemudi mobil, tata letak tombol, kontrol gerak, dan getaran yang kamu sukai"
                 android:textColor="@color/launcher_text_dim"
                 android:textSize="@dimen/_7ssp" />
 
-            <!-- 载具转向方式 -->
+            <!-- Cara belok kendaraan -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -345,7 +345,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="载具转向方式"
+                        android:text="Cara Belok Kendaraan"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -354,7 +354,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="驾驶载具时使用摇杆、左右方向键或滑动控制方向"
+                        android:text="Gunakan joystick, tombol kiri/kanan, atau geser untuk mengatur arah saat mengemudi"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -370,7 +370,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 触控按键布局 -->
+            <!-- Tata letak tombol sentuh -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -388,7 +388,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="触控按键布局"
+                        android:text="Tata Letak Tombol Sentuh"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -397,7 +397,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="切换传统按键排布或双侧自适应操作布局"
+                        android:text="Ganti antara tata letak tombol tradisional atau tata letak adaptif dua sisi"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -413,7 +413,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 重力感应驾驶 -->
+            <!-- Kemudi sensor gravitasi -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -431,7 +431,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="重力感应驾驶"
+                        android:text="Kemudi Sensor Gravitasi"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -440,7 +440,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="倾斜手机辅助控制车辆方向与空中俯仰姿态"
+                        android:text="Miringkan ponsel untuk membantu mengendalikan arah kendaraan dan sikap pitch di udara"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -456,7 +456,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 摩托车摇杆转向 -->
+            <!-- Belok motor dengan joystick -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -474,7 +474,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="摩托车摇杆转向"
+                        android:text="Belok Motor dengan Joystick"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -483,7 +483,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="骑乘摩托车与自行车时使用摇杆同时控制转向与前后翘头"
+                        android:text="Gunakan joystick untuk mengatur belok sekaligus wheelie saat mengendarai motor dan sepeda"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -501,7 +501,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 触控震动反馈 -->
+            <!-- Getaran sentuhan -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -519,7 +519,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="触控震动反馈"
+                        android:text="Getaran Sentuhan"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -528,7 +528,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="碰撞、射击与爆炸时调用手机震动马达反馈"
+                        android:text="Memakai motor getar ponsel saat tabrakan, tembakan, dan ledakan"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -547,7 +547,7 @@
                 android:layout_marginTop="@dimen/_4sdp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 摇杆转向灵敏度 (MOB_ANA) -->
+            <!-- Sensitivitas belok joystick (MOB_ANA) -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -565,7 +565,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="摇杆方向盘转向灵敏度"
+                        android:text="Sensitivitas Kemudi Joystick"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -574,7 +574,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="原版单机模拟摇杆驾驶汽车时的车轮打方向响应速度"
+                        android:text="Kecepatan respons roda depan saat menyetir mobil dengan joystick simulasi versi single player asli"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -605,7 +605,7 @@
                 android:layout_marginTop="@dimen/_4sdp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 滑动转向灵敏度 (MOB_FLK) -->
+            <!-- Sensitivitas geser untuk belok (MOB_FLK) -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -623,7 +623,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="滑动转向灵敏度"
+                        android:text="Sensitivitas Geser untuk Belok"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -632,7 +632,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="选择滑动转向模式时的方向盘跟随灵敏度"
+                        android:text="Sensitivitas setir mengikuti jari saat memilih mode geser untuk belok"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -658,7 +658,7 @@
             </LinearLayout>
         </LinearLayout>
 
-        <!-- 卡片：外接键鼠与手柄映射 -->
+        <!-- Kartu: pemetaan keyboard, mouse, dan gamepad eksternal -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -671,7 +671,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:tag="theme_accent_text"
-                android:text="外接键鼠与手柄操作映射"
+                android:text="Pemetaan Keyboard, Mouse, dan Gamepad Eksternal"
                 android:textColor="@color/launcher_accent"
                 android:textSize="@dimen/_9ssp"
                 android:textStyle="bold" />
@@ -681,11 +681,11 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/_2sdp"
                 android:layout_marginBottom="@dimen/_6sdp"
-                android:text="支持蓝牙/OTG 外接键盘鼠标、模拟器按键映射以及游戏手柄摇杆方向设置"
+                android:text="Mendukung keyboard dan mouse eksternal Bluetooth/OTG, pemetaan tombol emulator, dan pengaturan arah joystick gamepad"
                 android:textColor="@color/launcher_text_dim"
                 android:textSize="@dimen/_7ssp" />
 
-            <!-- 启用键鼠快捷键映射 -->
+            <!-- Aktifkan pemetaan pintasan keyboard dan mouse -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -703,7 +703,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="启用外接键盘与鼠标快捷键映射"
+                        android:text="Aktifkan Pemetaan Pintasan Keyboard dan Mouse Eksternal"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -712,7 +712,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="将物理键盘按键映射为电脑端 SA-MP 标准联机指令与移动操作"
+                        android:text="Petakan tombol keyboard fisik ke perintah multiplayer standar SA-MP versi PC dan gerakan"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -730,7 +730,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 手柄右摇杆水平反转 (MOB_JIA) -->
+            <!-- Balik horizontal joystick kanan gamepad (MOB_JIA) -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -748,7 +748,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="手柄右摇杆水平视角反转"
+                        android:text="Balik Arah Horizontal Joystick Kanan Gamepad"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -757,7 +757,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="反转外接蓝牙手柄右摇杆的左右镜头旋转方向"
+                        android:text="Balik arah putar kamera kiri-kanan pada joystick kanan gamepad Bluetooth eksternal"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -775,7 +775,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 手柄右摇杆垂直反转 (MOB_JIB) -->
+            <!-- Balik vertikal joystick kanan gamepad (MOB_JIB) -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -793,7 +793,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="手柄右摇杆垂直视角反转"
+                        android:text="Balik Arah Vertikal Joystick Kanan Gamepad"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -802,7 +802,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="反转外接蓝牙手柄右摇杆的上下镜头俯仰方向"
+                        android:text="Balik arah dongak kamera atas-bawah pada joystick kanan gamepad Bluetooth eksternal"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -815,7 +815,7 @@
                     android:track="@drawable/bg_track" />
             </LinearLayout>
 
-            <!-- 键鼠快捷键映射一览表 -->
+            <!-- Tabel ringkas pemetaan pintasan keyboard dan mouse -->
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -823,7 +823,7 @@
                 android:background="@drawable/launcher_input_bg"
                 android:lineSpacingExtra="@dimen/_2sdp"
                 android:padding="@dimen/_8sdp"
-                android:text="【电脑端标准键鼠映射表】\n• W / A / S / D 或方向键：人物行走 / 载具转向 / 选人切换\n• T 或 F6：打开聊天输入框　　• TAB：查看在线玩家计分板\n• F 或 Enter：驾驶位上车/下车　• G：副驾驶/乘客位上车\n• 左 Ctrl：开火攻击 / 出生确认　• 左 Alt：慢走 / 载具武器开火\n• 空格 或 左 Shift：冲刺跑 / 载具手刹　• C：蹲下　• H：鸣笛 / 互动\n• Y / N / 2：服务器菜单确认/取消/副任务　• Q / E：左右侧看\n• 小键盘 8 / 4 / 6 / 2：飞机俯仰与液压控制　• B 或 V：语音麦克风发言\n• F7：显示/隐藏聊天框　　• F8：立即保存高清游戏截图"
+                android:text="[Tabel Pemetaan Keyboard dan Mouse Standar PC]\n• W / A / S / D atau tombol panah: karakter berjalan / belok kendaraan / ganti pilihan karakter\n• T atau F6: buka kotak input chat  • TAB: lihat scoreboard pemain online\n• F atau Enter: naik/turun kendaraan di kursi pengemudi • G: naik di kursi penumpang depan\n• Ctrl kiri: tembak / serang / konfirmasi spawn • Alt kiri: jalan pelan / tembak senjata kendaraan\n• Spasi atau Shift kiri: sprint / rem tangan kendaraan • C: jongkok • H: klakson / interaksi\n• Y / N / 2: konfirmasi/batal/misi sampingan menu server • Q / E: lihat kiri/kanan\n• Numpad 8 / 4 / 6 / 2: pitch pesawat dan kontrol hidrolik • B atau V: bicara lewat mikrofon\n• F7: tampilkan/sembunyikan kotak chat  • F8: langsung simpan tangkapan layar game HD"
                 android:textColor="@color/launcher_text_dim"
                 android:textSize="@dimen/_7ssp" />
         </LinearLayout>

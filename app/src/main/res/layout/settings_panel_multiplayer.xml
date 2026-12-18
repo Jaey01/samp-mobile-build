@@ -15,7 +15,7 @@
         android:orientation="vertical"
         android:padding="@dimen/_12sdp">
 
-        <!-- 卡片：游戏数据包一键导入 -->
+        <!-- Kartu: impor paket data game sekali ketuk -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -40,7 +40,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="游戏数据包导入（.zip）"
+                        android:text="Impor Paket Data Game (.zip)"
                         android:textColor="@color/launcher_accent"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -50,7 +50,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_2sdp"
-                        android:text="检测中..."
+                        android:text="Mendeteksi..."
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -63,14 +63,14 @@
                     android:background="@drawable/launcher_btn_primary"
                     android:gravity="center"
                     android:paddingHorizontal="@dimen/_12sdp"
-                    android:text="一键导入 .zip"
+                    android:text="Impor .zip Sekali Ketuk"
                     android:textColor="@color/launcher_on_accent"
                     android:textSize="@dimen/_8ssp"
                     android:textStyle="bold" />
             </LinearLayout>
         </LinearLayout>
 
-        <!-- 卡片：角色与服务器兼容 -->
+        <!-- Kartu: karakter dan kompatibilitas server -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -81,7 +81,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="角色身份与协议兼容"
+                android:text="Identitas Karakter dan Kompatibilitas Protokol"
                 android:textColor="@color/launcher_accent"
                 android:textSize="@dimen/_9ssp"
                 android:textStyle="bold" />
@@ -91,11 +91,11 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/_2sdp"
                 android:layout_marginBottom="@dimen/_8sdp"
-                android:text="配置进入服务器时使用的角色名称、通信协议与文字编码"
+                android:text="Atur nama karakter, protokol komunikasi, dan encoding teks yang dipakai saat masuk server"
                 android:textColor="@color/launcher_text_dim"
                 android:textSize="@dimen/_7ssp" />
 
-            <!-- 默认游戏昵称 -->
+            <!-- Nickname game default -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -113,7 +113,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="默认游戏昵称"
+                        android:text="Nickname Game Default"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -122,7 +122,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="连接服务器时使用的角色名，支持英文、数字与下划线"
+                        android:text="Nama karakter saat terhubung ke server, mendukung huruf Latin, angka, dan underscore"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -133,7 +133,7 @@
                     android:layout_height="@dimen/_28sdp"
                     android:background="@drawable/launcher_input_bg"
                     android:gravity="center_vertical"
-                    android:hint="输入游戏昵称"
+                    android:hint="Masukkan nickname game"
                     android:imeOptions="actionDone"
                     android:inputType="textNoSuggestions"
                     android:maxLength="24"
@@ -149,7 +149,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 客户端协议版本 -->
+            <!-- Versi protokol client -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -167,7 +167,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="客户端协议版本"
+                        android:text="Versi Protokol Client"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -176,7 +176,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="模拟对应的客户端版本号以适配不同服务器限制"
+                        android:text="Menyamar sebagai versi client tertentu untuk menyesuaikan batasan server yang berbeda"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -192,7 +192,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 服务器文字编码 -->
+            <!-- Encoding teks server -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -210,7 +210,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="服务器文字编码"
+                        android:text="Encoding Teks Server"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -219,7 +219,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="国内服务器一般为 GBK，如遇中文乱码请切换为 UTF-8"
+                        android:text="Server di Tiongkok biasanya memakai GBK, jika teks Mandarin acak-acakan ganti ke UTF-8"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -230,7 +230,7 @@
                     android:layout_height="@dimen/_26sdp" />
             </LinearLayout>
 
-            <!-- 隐藏的旧字段兼容占位 -->
+            <!-- Placeholder tersembunyi untuk kompatibilitas field lama -->
             <RelativeLayout
                 android:id="@+id/game_version_layout"
                 android:layout_width="match_parent"
@@ -243,7 +243,7 @@
             </RelativeLayout>
         </LinearLayout>
 
-        <!-- 卡片：连接与数据同步 -->
+        <!-- Kartu: koneksi dan sinkronisasi data -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -255,7 +255,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="连接与资源选项"
+                android:text="Opsi Koneksi dan Resource"
                 android:textColor="@color/launcher_accent"
                 android:textSize="@dimen/_9ssp"
                 android:textStyle="bold" />
@@ -265,11 +265,11 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/_2sdp"
                 android:layout_marginBottom="@dimen/_8sdp"
-                android:text="管理进服连接速度、服务器自定义模型下载与本地文件校验"
+                android:text="Atur kecepatan koneksi masuk server, unduhan model kustom server, dan verifikasi file lokal"
                 android:textColor="@color/launcher_text_dim"
                 android:textSize="@dimen/_7ssp" />
 
-            <!-- 快速连接 -->
+            <!-- Koneksi cepat -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -287,7 +287,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="快速连接服务器"
+                        android:text="Koneksi Cepat ke Server"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -296,7 +296,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="缩短进服连接握手间隔，加快进入与重连服务器的速度"
+                        android:text="Perpendek interval handshake koneksi agar masuk dan reconnect ke server lebih cepat"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -314,7 +314,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 下载服务器自定义模型 -->
+            <!-- Unduh model kustom server -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -332,7 +332,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="下载服务器自定义模型"
+                        android:text="Unduh Model Kustom Server"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -341,7 +341,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="在支持自定义模型的服务器中自动接收并加载人物与建筑资源"
+                        android:text="Otomatis menerima dan memuat resource karakter dan bangunan di server yang mendukung model kustom"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -359,7 +359,7 @@
                 android:layout_height="1dp"
                 android:background="@color/launcher_stroke" />
 
-            <!-- 保留本地数据包修改 -->
+            <!-- Pertahankan modifikasi paket data lokal -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -377,7 +377,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="保留本地数据包修改"
+                        android:text="Pertahankan Modifikasi Paket Data Lokal"
                         android:textColor="@color/launcher_text"
                         android:textSize="@dimen/_9ssp"
                         android:textStyle="bold" />
@@ -386,7 +386,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="@dimen/_1sdp"
-                        android:text="跳过启动器原始文件完整性检查，避免手工替换的数据文件被还原"
+                        android:text="Lewati pemeriksaan integritas file asli launcher, agar file data yang diganti manual tidak dikembalikan"
                         android:textColor="@color/launcher_text_dim"
                         android:textSize="@dimen/_7ssp" />
                 </LinearLayout>
@@ -400,7 +400,7 @@
             </LinearLayout>
         </LinearLayout>
 
-        <!-- 卡片：启动器主题配色 -->
+        <!-- Kartu: warna tema launcher -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -413,7 +413,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:tag="theme_accent_text"
-                android:text="启动器主题配色"
+                android:text="Warna Tema Launcher"
                 android:textColor="@color/launcher_accent"
                 android:textSize="@dimen/_9ssp"
                 android:textStyle="bold" />
@@ -422,7 +422,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="@dimen/_2sdp"
-                android:text="选择预设主题色或拖动下方色相条自由定制你喜欢的启动器与进度条颜色"
+                android:text="Pilih warna tema preset atau geser bar hue di bawah untuk mengatur sendiri warna launcher dan bar progres kesukaanmu"
                 android:textColor="@color/launcher_text_dim"
                 android:textSize="@dimen/_7ssp" />
 
@@ -440,7 +440,7 @@
                     android:layout_weight="1"
                     android:background="@drawable/launcher_btn_outline"
                     android:gravity="center"
-                    android:text="经典金"
+                    android:text="Emas Klasik"
                     android:textColor="#FFAE1A"
                     android:textSize="@dimen/_7ssp"
                     android:textStyle="bold" />
@@ -453,7 +453,7 @@
                     android:layout_weight="1"
                     android:background="@drawable/launcher_btn_outline"
                     android:gravity="center"
-                    android:text="霓虹青"
+                    android:text="Cyan Neon"
                     android:textColor="#18DCFF"
                     android:textSize="@dimen/_7ssp"
                     android:textStyle="bold" />
@@ -466,7 +466,7 @@
                     android:layout_weight="1"
                     android:background="@drawable/launcher_btn_outline"
                     android:gravity="center"
-                    android:text="翡翠绿"
+                    android:text="Hijau Zamrud"
                     android:textColor="#2ECC71"
                     android:textSize="@dimen/_7ssp"
                     android:textStyle="bold" />
@@ -479,7 +479,7 @@
                     android:layout_weight="1"
                     android:background="@drawable/launcher_btn_outline"
                     android:gravity="center"
-                    android:text="竞速红"
+                    android:text="Merah Balap"
                     android:textColor="#FF4757"
                     android:textSize="@dimen/_7ssp"
                     android:textStyle="bold" />
@@ -492,7 +492,7 @@
                     android:layout_weight="1"
                     android:background="@drawable/launcher_btn_outline"
                     android:gravity="center"
-                    android:text="电光紫"
+                    android:text="Ungu Elektrik"
                     android:textColor="#A55EEA"
                     android:textSize="@dimen/_7ssp"
                     android:textStyle="bold" />
@@ -504,7 +504,7 @@
                     android:layout_weight="1"
                     android:background="@drawable/launcher_btn_outline"
                     android:gravity="center"
-                    android:text="极客蓝"
+                    android:text="Biru Geek"
                     android:textColor="#3788FF"
                     android:textSize="@dimen/_7ssp"
                     android:textStyle="bold" />
@@ -521,7 +521,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="自定义色相滑条"
+                    android:text="Slider Hue Kustom"
                     android:textColor="@color/launcher_text"
                     android:textSize="@dimen/_8ssp"
                     android:textStyle="bold" />

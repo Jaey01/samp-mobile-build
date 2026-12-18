@@ -247,14 +247,14 @@ public final class ModAssetTool {
             @Nullable ProgressCallback progress
     ) throws IOException {
         if (uris == null || uris.isEmpty()) {
-            throw new IllegalArgumentException("未选择任何文件");
+            throw new IllegalArgumentException("Tidak ada file yang dipilih");
         }
         ModManager.ensureDirectories(ctx);
 
-        notifyProgress(progress, "正在读取所选文件…");
+        notifyProgress(progress, "Membaca file yang dipilih…");
         List<RawAsset> assets = collectAssetsFromUris(ctx, uris);
         if (assets.isEmpty()) {
-            throw new IOException("未在所选文件中找到可导入的资产（.dff / .ifp / .col / .txd / .png）");
+            throw new IOException("Tidak ditemukan aset yang bisa diimpor di file terpilih (.dff / .ifp / .col / .txd / .png)");
         }
 
         String cleanPack = sanitizePackFolder(rawPackName);
@@ -268,7 +268,7 @@ public final class ModAssetTool {
             packDir = new File(modRoot, cleanPack + "_" + (suffix++));
         }
         if (!packDir.mkdirs()) {
-            throw new IOException("无法创建模组目录: " + packDir.getName());
+            throw new IOException("Tidak dapat membuat folder mod: " + packDir.getName());
         }
 
         ImportResult res = new ImportResult();
@@ -328,7 +328,7 @@ public final class ModAssetTool {
                     outName = m.baseName.toLowerCase(Locale.ROOT);
                 }
                 if (outName.length() > 23) {
-                    res.warnings.add("跳过过长模型名（>23字符）: " + outName);
+                    res.warnings.add("Nama model terlalu panjang dilewati (>23 karakter): " + outName);
                     continue;
                 }
                 if (!writtenModels.add(outName)) {
@@ -363,7 +363,7 @@ public final class ModAssetTool {
             int imgTotal = imageAssets.size();
             for (int i = 0; i < imgTotal; i++) {
                 RawAsset img = imageAssets.get(i);
-                notifyProgress(progress, "正在解码图片贴图 (" + (i + 1) + "/" + imgTotal + "): " + img.baseName);
+                notifyProgress(progress, "Mendekode tekstur gambar (" + (i + 1) + "/" + imgTotal + "): " + img.baseName);
                 String texName = stripExtension(img.baseName);
                 if (texName.isEmpty()) continue;
                 String lowerKey = texName.toLowerCase(Locale.ROOT);
@@ -374,14 +374,14 @@ public final class ModAssetTool {
                 if (dt != null) {
                     texMap.put(lowerKey, dt);
                 } else {
-                    res.warnings.add("无法解码图片: " + img.baseName);
+                    res.warnings.add("Tidak dapat mendekode gambar: " + img.baseName);
                 }
             }
 
             // 5. Decode PC RenderWare .txd archives (fill any textures not already provided by PNGs)
             for (int i = 0; i < txdAssets.size(); i++) {
                 RawAsset txd = txdAssets.get(i);
-                notifyProgress(progress, "正在解析 PC TXD 贴图库 (" + (i + 1) + "/" + txdAssets.size() + "): " + txd.baseName);
+                notifyProgress(progress, "Mengurai pustaka tekstur PC TXD (" + (i + 1) + "/" + txdAssets.size() + "): " + txd.baseName);
                 List<DecodedTexture> extracted = decodeTxdBytes(txd.bytes, res.warnings);
                 for (DecodedTexture dt : extracted) {
                     String lowerKey = dt.name.toLowerCase(Locale.ROOT);
@@ -395,14 +395,14 @@ public final class ModAssetTool {
             if (!texMap.isEmpty()) {
                 String dbName = sanitizeTexDbName(res.packName);
                 File texDbDir = new File(packDir, "texdb/" + dbName);
-                notifyProgress(progress, "正在编译 Android 贴图库 texdb/" + dbName + " (" + texMap.size() + " 张)…");
+                notifyProgress(progress, "Mengompilasi pustaka tekstur Android texdb/" + dbName + " (" + texMap.size() + " gambar)…");
                 compileTextureDatabase(texDbDir, dbName, new ArrayList<>(texMap.values()));
                 res.compiledTextureCount = texMap.size();
                 res.texDbName = dbName;
             }
 
             if (res.modelCount == 0 && res.compiledTextureCount == 0 && res.passthroughFileCount == 0) {
-                throw new IOException("未检测到任何有效的模型 (.dff/.ifp/.col) 或贴图 (.png/.txd)");
+                throw new IOException("Tidak terdeteksi model valid (.dff/.ifp/.col) atau tekstur (.png/.txd)");
             }
 
             // 7. Register pack in modloader.json at top priority so it overrides base/Remastered packs
@@ -450,19 +450,19 @@ public final class ModAssetTool {
             String lowerName = displayName.toLowerCase(Locale.ROOT);
             if (lowerName.endsWith(".zip")) {
                 try (InputStream raw = ctx.getContentResolver().openInputStream(uri)) {
-                    if (raw == null) throw new IOException("无法读取压缩包: " + displayName);
+                    if (raw == null) throw new IOException("Tidak dapat membaca arsip: " + displayName);
                     try (ZipInputStream zis = new ZipInputStream(raw)) {
                         ZipEntry entry;
                         while ((entry = zis.getNextEntry()) != null) {
                             if (++entryCount > MAX_ZIP_ENTRIES) {
-                                throw new IOException("压缩包内文件数超过限制 (" + MAX_ZIP_ENTRIES + ")");
+                                throw new IOException("Jumlah file dalam arsip melebihi batas (" + MAX_ZIP_ENTRIES + ")");
                             }
                             if (!entry.isDirectory()) {
                                 String entryName = entry.getName().replace('\\', '/');
                                 if (!entryName.startsWith("/") && !entryName.contains("..")) {
                                     long remaining = MAX_TOTAL_IMPORT_BYTES - totalBytes;
                                     if (remaining <= 0) {
-                                        throw new IOException("导入资源总大小超过 256 MB 限制");
+                                        throw new IOException("Total ukuran impor resource melebihi batas 256 MB");
                                     }
                                     int cap = (int) Math.min(128L * 1024L * 1024L, remaining);
                                     byte[] data = readAllBytesBounded(zis, cap);
@@ -476,13 +476,13 @@ public final class ModAssetTool {
                 }
             } else {
                 if (++entryCount > MAX_ZIP_ENTRIES) {
-                    throw new IOException("导入文件数超过限制 (" + MAX_ZIP_ENTRIES + ")");
+                    throw new IOException("Jumlah file impor melebihi batas (" + MAX_ZIP_ENTRIES + ")");
                 }
                 try (InputStream is = ctx.getContentResolver().openInputStream(uri)) {
-                    if (is == null) throw new IOException("无法读取文件: " + displayName);
+                    if (is == null) throw new IOException("Tidak dapat membaca file: " + displayName);
                     long remaining = MAX_TOTAL_IMPORT_BYTES - totalBytes;
                     if (remaining <= 0) {
-                        throw new IOException("导入资源总大小超过 256 MB 限制");
+                        throw new IOException("Total ukuran impor resource melebihi batas 256 MB");
                     }
                     int cap = (int) Math.min(128L * 1024L * 1024L, remaining);
                     byte[] data = readAllBytesBounded(is, cap);
@@ -667,7 +667,7 @@ public final class ModAssetTool {
         int rootType = readLE32(data, 0);
         long rootSize = readLE32(data, 4) & 0xFFFFFFFFL;
         if (rootType != RW_TEXDICTIONARY) {
-            if (warnings != null) warnings.add("TXD 文件头无效 (非 RenderWare TEXDICTIONARY)");
+            if (warnings != null) warnings.add("Header file TXD tidak valid (bukan RenderWare TEXDICTIONARY)");
             return result;
         }
         int end = (int) Math.min((long) data.length, 12L + rootSize);
@@ -715,7 +715,7 @@ public final class ModAssetTool {
         int platformId = readLE32(data, s);
         // 8 = D3D8 (GTA3/VC/SA), 9 = D3D9 (GTA:SA PC)
         if (platformId != 8 && platformId != 9) {
-            if (warnings != null) warnings.add("跳过非 PC 平台 TXD 贴图 (platform=" + platformId + ")");
+            if (warnings != null) warnings.add("Tekstur TXD non-PC dilewati (platform=" + platformId + ")");
             return null;
         }
         String name = readNullTermAscii(data, s + 8, 32).trim();
@@ -729,7 +729,7 @@ public final class ModAssetTool {
         int flagsOrComp = data[s + 87] & 0xFF;
 
         if (width <= 0 || height <= 0 || width > 4096 || height > 4096) {
-            if (warnings != null) warnings.add("跳过异常尺寸贴图: " + name + " (" + width + "x" + height + ")");
+            if (warnings != null) warnings.add("Tekstur berukuran tidak wajar dilewati: " + name + " (" + width + "x" + height + ")");
             return null;
         }
 
@@ -790,7 +790,7 @@ public final class ModAssetTool {
             rgba = decode16Bit(data, cur, mip0Size, width, height, formatMask);
         } else {
             if (warnings != null) {
-                warnings.add("不支持的 TXD 贴图格式: " + name + " (depth=" + depth + ", fmt=0x"
+                warnings.add("Format tekstur TXD tidak didukung: " + name + " (depth=" + depth + ", fmt=0x"
                         + Integer.toHexString(rasterFormat) + ", d3d=0x" + Integer.toHexString(d3dFmtOrAlpha) + ")");
             }
             return null;
@@ -1059,7 +1059,7 @@ public final class ModAssetTool {
 
     public static void compileTextureDatabase(File outDir, String dbName, List<DecodedTexture> textures) throws IOException {
         if (!outDir.exists() && !outDir.mkdirs()) {
-            throw new IOException("无法创建贴图库目录: " + outDir.getAbsolutePath());
+            throw new IOException("Tidak dapat membuat folder pustaka tekstur: " + outDir.getAbsolutePath());
         }
 
         File txtFile = new File(outDir, dbName + ".txt");
@@ -1268,7 +1268,7 @@ public final class ModAssetTool {
         while ((n = is.read(buf)) > 0) {
             total += n;
             if (total > maxBytes) {
-                throw new IOException("单个文件超过 128 MB 限制");
+                throw new IOException("Satu file melebihi batas 128 MB");
             }
             bos.write(buf, 0, n);
         }

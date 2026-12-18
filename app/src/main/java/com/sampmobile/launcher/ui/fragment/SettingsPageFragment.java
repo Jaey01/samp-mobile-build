@@ -90,15 +90,15 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
     private static final int CAT_HELP_ABOUT  = 8;
 
     private static final String[] CATEGORY_TITLES = {
-            "联机",
-            "画面",
-            "镜头",
-            "操作",
-            "音频",
-            "界面与聊天",
-            "截图库",
-            "问题反馈",
-            "帮助与关于"
+            "Multiplayer",
+            "Grafis",
+            "Kamera",
+            "Kontrol",
+            "Audio",
+            "Antarmuka dan Chat",
+            "Galeri Tangkapan Layar",
+            "Laporan Masalah",
+            "Bantuan dan Tentang"
     };
 
     private int currentCategory = CAT_MULTIPLAYER;
@@ -163,16 +163,16 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
     private GtaSaSliderView slider_nametag_size, slider_textlabel_size;
     private TextView tv_nametag_size_val, tv_textlabel_size_val;
 
-    // 截图库
+    // Galeri tangkapan layar
     private TextView btn_ss_mode_hud, btn_ss_mode_game, tv_screenshots_summary, tv_screenshots_empty;
     private RecyclerView rv_screenshots;
     private final List<File> screenshotFiles = new ArrayList<>();
     private ScreenshotAdapter screenshotAdapter;
 
-    // 问题反馈
+    // Laporan masalah
     private TextView tv_diag_status_title, tv_diag_status_desc;
 
-    // 帮助与关于
+    // Bantuan dan tentang
     private TextView tv_help_mods_body, tv_help_faq_body, tv_help_commands;
     private TextView tv_about_version_line, tv_about_summary;
 
@@ -181,27 +181,27 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
 
     private static final String[] SAMP_VERSION_ITEMS = {"0.3.7", "0.3.7-R4", "0.3.7-R5", "0.3.DL-R1"};
     private static final String[] CHARSET_ITEMS = {"GBK", "UTF-8", "BIG5", "CP1251"};
-    private static final String[] FPS_ITEMS = {"无限制", "30", "45", "60", "75", "90", "120", "144"};
+    private static final String[] FPS_ITEMS = {"Tanpa batas", "30", "45", "60", "75", "90", "120", "144"};
     private static final int[] FPS_VALUES = {0, 30, 45, 60, 75, 90, 120, 144};
-    private static final String[] ASPECT_RATIO_ITEMS = {"自动适配屏幕", "16:9 标准宽屏", "20:9 全面屏", "21:9 超宽屏", "16:10 平板比例", "4:3 经典比例"};
-    private static final String[] VISUAL_FX_ITEMS = {"低", "中", "高", "极高"};
-    private static final String[] SHADOWS_ITEMS = {"关闭", "经典", "高级实时"};
-    private static final String[] CAR_REFL_ITEMS = {"关闭", "低", "中", "高"};
-    private static final String[] TRAFFIC_ITEMS = {"稀少", "适中", "密集"};
-    private static final String[] PED_ZOOM_ITEMS = {"近距", "标准", "远距"};
-    private static final String[] VEH_CAM_ITEMS = {"低视角", "高视角"};
-    private static final String[] TARGETING_ITEMS = {"锁定辅助", "自由准星"};
-    private static final String[] STEERING_ITEMS = {"虚拟摇杆", "左右按键", "滑动转向"};
-    private static final String[] LAYOUT_ITEMS = {"经典布局", "双侧自适应"};
-    private static final String[] ACCEL_ITEMS = {"关闭", "轻度", "重度"};
+    private static final String[] ASPECT_RATIO_ITEMS = {"Sesuaikan layar otomatis", "16:9 Layar lebar standar", "20:9 Layar penuh", "21:9 Ultra lebar", "16:10 Rasio tablet", "4:3 Rasio klasik"};
+    private static final String[] VISUAL_FX_ITEMS = {"Rendah", "Sedang", "Tinggi", "Sangat tinggi"};
+    private static final String[] SHADOWS_ITEMS = {"Nonaktif", "Klasik", "Lanjutan (real-time)"};
+    private static final String[] CAR_REFL_ITEMS = {"Nonaktif", "Rendah", "Sedang", "Tinggi"};
+    private static final String[] TRAFFIC_ITEMS = {"Jarang", "Menengah", "Padat"};
+    private static final String[] PED_ZOOM_ITEMS = {"Dekat", "Standar", "Jauh"};
+    private static final String[] VEH_CAM_ITEMS = {"Sudut rendah", "Sudut tinggi"};
+    private static final String[] TARGETING_ITEMS = {"Bantuan bidik", "Bidik bebas"};
+    private static final String[] STEERING_ITEMS = {"Joystick virtual", "Tombol kiri/kanan", "Geser untuk belok"};
+    private static final String[] LAYOUT_ITEMS = {"Tata letak klasik", "Adaptif dua sisi"};
+    private static final String[] ACCEL_ITEMS = {"Nonaktif", "Ringan", "Berat"};
     private static final String[] RADIO_STATION_ITEMS = {
-            "关闭电台", "Playback FM", "K-Rose", "K-DST", "Bounce FM",
+            "Matikan radio", "Playback FM", "K-Rose", "K-DST", "Bounce FM",
             "SF-UR", "Radio Los Santos", "Radio X", "CSR 103.9",
-            "K-Jah West", "Master Sounds", "WCTR", "自定义音乐"
+            "K-Jah West", "Master Sounds", "WCTR", "Musik kustom"
     };
-    private static final String[] VOICE_MIC_MODE_ITEMS = {"按住说话", "点击切换"};
-    private static final String[] CROSSHAIR_STYLE_ITEMS = {"原版经典准星", "精简十字准星", "中心高亮圆点", "十字加圆点", "隐藏准星"};
-    private static final String[] FONT_FAMILY_ITEMS = {"默认中文黑体", "经典西文粗体", "自定义字体"};
+    private static final String[] VOICE_MIC_MODE_ITEMS = {"Tahan untuk bicara", "Ketuk untuk ganti"};
+    private static final String[] CROSSHAIR_STYLE_ITEMS = {"Crosshair klasik asli", "Crosshair silang ringkas", "Titik terang di tengah", "Silang dan titik", "Sembunyikan crosshair"};
+    private static final String[] FONT_FAMILY_ITEMS = {"Bawaan (Hei Mandarin)", "Latin tebal klasik", "Font kustom"};
 
     private static final int[] PANEL_LAYOUTS = {
             R.layout.settings_panel_multiplayer,
@@ -446,7 +446,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
         slider_textlabel_size = view.findViewById(R.id.slider_textlabel_size);
         tv_textlabel_size_val = view.findViewById(R.id.tv_textlabel_size_val);
 
-        // 截图库
+        // Galeri tangkapan layar
         btn_ss_mode_hud = view.findViewById(R.id.btn_ss_mode_hud);
         btn_ss_mode_game = view.findViewById(R.id.btn_ss_mode_game);
         tv_screenshots_summary = view.findViewById(R.id.tv_screenshots_summary);
@@ -456,18 +456,18 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
         screenshotAdapter = new ScreenshotAdapter();
         rv_screenshots.setAdapter(screenshotAdapter);
 
-        // 问题反馈
+        // Laporan masalah
         tv_diag_status_title = view.findViewById(R.id.tv_diag_status_title);
         tv_diag_status_desc = view.findViewById(R.id.tv_diag_status_desc);
 
-        // 帮助与关于
+        // Bantuan dan tentang
         tv_help_mods_body = view.findViewById(R.id.tv_help_mods_body);
         tv_help_faq_body = view.findViewById(R.id.tv_help_faq_body);
         tv_help_commands = view.findViewById(R.id.tv_help_commands);
         tv_about_version_line = view.findViewById(R.id.tv_about_version_line);
         tv_about_summary = view.findViewById(R.id.tv_about_summary);
 
-        // 游戏数据包一键导入
+        // Impor paket data game sekali ketuk
         tv_gamedata_status = view.findViewById(R.id.tv_gamedata_status);
         btn_import_gamedata_zip = view.findViewById(R.id.btn_import_gamedata_zip);
         if (btn_import_gamedata_zip != null) {
@@ -481,9 +481,9 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
         if (tv_gamedata_status == null || !isAdded()) return;
         List<String> missing = GameDataImporter.findMissingCoreFiles(requireContext().getExternalFilesDir(null));
         if (missing.isEmpty()) {
-            tv_gamedata_status.setText("状态：游戏数据包已就绪（可随时重新选择 .zip 覆盖导入）");
+            tv_gamedata_status.setText("Status: paket data game siap (bisa pilih .zip lagi kapan saja untuk menimpa)");
         } else {
-            tv_gamedata_status.setText("状态：未就绪，缺少 " + String.join("、", missing));
+            tv_gamedata_status.setText("Status: belum siap, kurang: " + String.join(", ", missing));
         }
     }
 
@@ -553,7 +553,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
             }
         });
 
-        // 启动器主题配色预设与自定义滑条
+        // Preset warna tema launcher dan slider kustom
         int[][] themePresets = {
                 {R.id.btn_theme_gold, 38},
                 {R.id.btn_theme_cyan, 186},
@@ -595,7 +595,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
         charset.setOnClickListener(v -> charset.showDropDown());
         charset.setOnItemClickListener((adapterView, v, i, l) -> savePreference("charset", CHARSET_ITEMS[i]));
 
-        // 帧率上限（默认 0 = 无限制）
+        // Batas frame rate (default 0 = tanpa batas)
         ArrayAdapter<String> fpsAdapter = createDropdownAdapter(FPS_ITEMS);
         fps_limit.setAdapter(fpsAdapter);
         fps_limit.setThreshold(0);
@@ -627,7 +627,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
         bindIndexedDropdown(dropdown_crosshair_style, CROSSHAIR_STYLE_ITEMS, "crosshair_style", 0);
         bindIndexedDropdown(dropdown_font_family, FONT_FAMILY_ITEMS, "font_family", 0);
 
-        // 步战视角距离 1..3
+        // Jarak sudut pandang jalan kaki 1..3
         ArrayAdapter<String> pedZoomAdapter = createDropdownAdapter(PED_ZOOM_ITEMS);
         dropdown_ped_cam_zoom.setAdapter(pedZoomAdapter);
         dropdown_ped_cam_zoom.setThreshold(0);
@@ -636,41 +636,41 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
         dropdown_ped_cam_zoom.setOnClickListener(v -> dropdown_ped_cam_zoom.showDropDown());
         dropdown_ped_cam_zoom.setOnItemClickListener((av, v, i, l) -> savePreference("ped_cam_zoom", i + 1));
 
-        // 四档画质预设
-        btn_gfx_preset_low.setOnClickListener(v -> applyGraphicsPreset(0, 0, 0, 60, 40, "省电流畅"));
-        btn_gfx_preset_med.setOnClickListener(v -> applyGraphicsPreset(1, 1, 1, 80, 60, "均衡标准"));
-        btn_gfx_preset_high.setOnClickListener(v -> applyGraphicsPreset(2, 1, 2, 100, 75, "高清画质"));
-        btn_gfx_preset_ultra.setOnClickListener(v -> applyGraphicsPreset(3, 2, 3, 100, 100, "极致画质"));
+        // Empat preset kualitas
+        btn_gfx_preset_low.setOnClickListener(v -> applyGraphicsPreset(0, 0, 0, 60, 40, "Hemat daya"));
+        btn_gfx_preset_med.setOnClickListener(v -> applyGraphicsPreset(1, 1, 1, 80, 60, "Seimbang"));
+        btn_gfx_preset_high.setOnClickListener(v -> applyGraphicsPreset(2, 1, 2, 100, 75, "Kualitas HD"));
+        btn_gfx_preset_ultra.setOnClickListener(v -> applyGraphicsPreset(3, 2, 3, 100, 100, "Kualitas maksimal"));
 
-        // 自定义游戏按键位置 (Change Button Position)
+        // Posisi tombol game kustom (Change Button Position)
         if (btn_open_hud_editor != null) {
             btn_open_hud_editor.setOnClickListener(v -> {
                 boolean next = !settings_prefs.getBoolean("open_hud_edit_on_start", false);
                 savePreference("open_hud_edit_on_start", next);
                 updateHudEditorButtonUI();
                 if (next) {
-                    Toast.makeText(requireContext(), "已开启：下次进入游戏将自动打开按键位置调整界面（游戏内也可随时点击底部 HUD 键或输入 /hudedit 打开）", Toast.LENGTH_LONG).show();
+                    Toast.makeText(requireContext(), "Aktif: saat masuk game berikutnya, layar pengaturan posisi tombol akan terbuka otomatis (bisa juga dibuka kapan saja lewat tombol HUD di bawah atau ketik /hudedit)", Toast.LENGTH_LONG).show();
                 } else {
-                    Toast.makeText(requireContext(), "已取消进服自动打开按键位置调整", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(requireContext(), "Pembukaan otomatis pengaturan posisi tombol saat masuk server dibatalkan", Toast.LENGTH_SHORT).show();
                 }
             });
         }
         if (btn_reset_hud_editor != null) {
             btn_reset_hud_editor.setOnClickListener(v -> {
-                showAlertDialog("确定要删除自定义按键布局文件 (Adjustable.cfg)，恢复 GTA:SA 原版默认按键位置吗？", (d, w) -> {
+                showAlertDialog("Yakin ingin menghapus file tata letak tombol kustom (Adjustable.cfg) dan mengembalikan ke posisi tombol bawaan GTA:SA?", (d, w) -> {
                     File adjFile = new File(requireContext().getExternalFilesDir(null), "Adjustable.cfg");
                     if (adjFile.exists()) {
                         adjFile.delete();
                     }
                     savePreference("open_hud_edit_on_start", false);
                     updateHudEditorButtonUI();
-                    Toast.makeText(requireContext(), "已恢复默认游戏按键位置", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(requireContext(), "Posisi tombol game dikembalikan ke default", Toast.LENGTH_SHORT).show();
                     d.dismiss();
                 }, (d, w) -> d.dismiss());
             });
         }
 
-        // 重置聊天框布局
+        // Reset tata letak kotak chat
         view.findViewById(R.id.btn_reset_chat_layout).setOnClickListener(v -> {
             savePreference("font_size", 25.0f);
             savePreference("chat_strings", 8);
@@ -679,27 +679,27 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
             savePreference("chat_sizex", 360);
             savePreference("chat_sizey", 110);
             setWidgetsForSettings();
-            Toast.makeText(requireContext(), "聊天窗口布局与字号已恢复默认", Toast.LENGTH_SHORT).show();
+            Toast.makeText(requireContext(), "Tata letak dan ukuran font chat dikembalikan ke default", Toast.LENGTH_SHORT).show();
         });
 
-        // 截图模式切换
+        // Ganti mode tangkapan layar
         btn_ss_mode_hud.setOnClickListener(v -> {
             savePreference("screenshot_mode", 0);
             updateScreenshotModeUI();
-            Toast.makeText(requireContext(), "已设为：含界面与聊天", Toast.LENGTH_SHORT).show();
+            Toast.makeText(requireContext(), "Diatur ke: dengan antarmuka dan chat", Toast.LENGTH_SHORT).show();
         });
         btn_ss_mode_game.setOnClickListener(v -> {
             savePreference("screenshot_mode", 1);
             updateScreenshotModeUI();
-            Toast.makeText(requireContext(), "已设为：仅游戏画面", Toast.LENGTH_SHORT).show();
+            Toast.makeText(requireContext(), "Diatur ke: hanya tampilan game", Toast.LENGTH_SHORT).show();
         });
         view.findViewById(R.id.btn_ss_refresh).setOnClickListener(v -> refreshScreenshotGallery());
         view.findViewById(R.id.btn_ss_clear_all).setOnClickListener(v -> confirmClearScreenshots());
 
-        // 问题反馈操作按钮
+        // Tombol aksi laporan masalah
         view.findViewById(R.id.btn_log_refresh).setOnClickListener(v -> {
             refreshDiagnosticStatus();
-            Toast.makeText(requireContext(), "运行状态检测已刷新", Toast.LENGTH_SHORT).show();
+            Toast.makeText(requireContext(), "Deteksi status operasional diperbarui", Toast.LENGTH_SHORT).show();
         });
         view.findViewById(R.id.btn_log_copy_report).setOnClickListener(v -> copyDiagnosticReport());
         view.findViewById(R.id.btn_log_share).setOnClickListener(v -> shareDiagnosticLogFile());
@@ -715,7 +715,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
     }
 
     private String fpsValueToLabel(int fps) {
-        if (fps <= 0) return "无限制";
+        if (fps <= 0) return "Tanpa batas";
         return String.valueOf(fps);
     }
 
@@ -778,7 +778,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
         savePreference("gta_resolution", res);
         savePreference("gta_draw_distance", dd);
         setWidgetsForSettings();
-        Toast.makeText(requireContext(), "已应用画质预设：" + label, Toast.LENGTH_SHORT).show();
+        Toast.makeText(requireContext(), "Preset kualitas diterapkan: " + label, Toast.LENGTH_SHORT).show();
     }
 
     private void updateGraphicsPresetUI() {
@@ -814,8 +814,8 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
         int accentColor = LauncherThemeManager.getAccentColor(requireContext());
         btn_open_hud_editor.setBackgroundTintList(ColorStateList.valueOf(accentColor));
         btn_open_hud_editor.setText(scheduled
-                ? "✓ 已预约：下次进入游戏将自动打开按键调整"
-                : "进入游戏时自动打开按键位置调整");
+                ? "✓ Terjadwal: pengaturan tombol akan terbuka otomatis saat masuk game berikutnya"
+                : "Buka pengaturan posisi tombol otomatis saat masuk game");
     }
 
     private void setupSliders() {
@@ -967,7 +967,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
 
         switchButton.setOnCheckedChangeListener((buttonView, isChecked) -> {
             if (isChecked && buttonView.isPressed()) {
-                showAlertDialog("开启此选项后，启动器将跳过原始文件完整性检查。若因手工替换数据包导致游戏异常，请关闭此选项。",
+                showAlertDialog("Jika opsi ini aktif, launcher akan melewati pemeriksaan integritas file asli. Matikan opsi ini jika game bermasalah karena paket data diganti manual.",
                         (dialog, which) -> dialog.dismiss(), (dialog, which) -> {
                             switchButton.setChecked(false);
                             dialog.dismiss();
@@ -978,11 +978,11 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
     }
 
     private void setupRestoreButton() {
-        restore_button.setOnClickListener(v -> showAlertDialog("确定要将所有联机、画面、镜头、操作、音频与界面设置恢复为默认值吗？", (dialog, which) -> {
+        restore_button.setOnClickListener(v -> showAlertDialog("Yakin ingin mengembalikan semua pengaturan multiplayer, grafis, kamera, kontrol, audio, dan antarmuka ke default?", (dialog, which) -> {
             Utils.restoreSettings(requireContext());
             LauncherThemeManager.setHue(requireContext(), LauncherThemeManager.DEFAULT_HUE);
             setWidgetsForSettings();
-            Toast.makeText(requireContext(), "已恢复全部默认设置", Toast.LENGTH_SHORT).show();
+            Toast.makeText(requireContext(), "Semua pengaturan dikembalikan ke default", Toast.LENGTH_SHORT).show();
             dialog.dismiss();
         }, (dialog, which) -> dialog.dismiss()));
     }
@@ -1099,7 +1099,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
     }
 
     // ════════════════════════════════════════════════════════════════════════
-    //  截图库
+    //  Galeri tangkapan layar
     // ════════════════════════════════════════════════════════════════════════
 
     private File getScreenshotsDir() {
@@ -1141,7 +1141,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
                     screenshotAdapter.notifyDataSetChanged();
                     tv_screenshots_empty.setVisibility(list.isEmpty() ? View.VISIBLE : View.GONE);
                     tv_screenshots_summary.setText(String.format(Locale.US,
-                            "共 %d 张截图 (%.2f MB) · 点击图片可放大预览或保存到手机相册",
+                            "Total %d tangkapan layar (%.2f MB) · ketuk gambar untuk memperbesar atau menyimpan ke galeri ponsel",
                             list.size(), finalBytes / (1024.0 * 1024.0)));
                 });
             }
@@ -1150,10 +1150,10 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
 
     private void confirmClearScreenshots() {
         if (screenshotFiles.isEmpty()) {
-            Toast.makeText(requireContext(), "截图库已经是空的", Toast.LENGTH_SHORT).show();
+            Toast.makeText(requireContext(), "Galeri tangkapan layar sudah kosong", Toast.LENGTH_SHORT).show();
             return;
         }
-        showAlertDialog("确定要清空截图库中的所有 " + screenshotFiles.size() + " 张截图吗？", (d, w) -> {
+        showAlertDialog("Yakin ingin mengosongkan semua " + screenshotFiles.size() + " tangkapan layar di galeri?", (d, w) -> {
             List<File> toDelete = new ArrayList<>(screenshotFiles);
             ioExecutor.execute(() -> {
                 for (File f : toDelete) {
@@ -1164,7 +1164,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
                     act.runOnUiThread(() -> {
                         if (!isAdded() || getContext() == null) return;
                         refreshScreenshotGallery();
-                        Toast.makeText(getContext(), "已清空全部截图", Toast.LENGTH_SHORT).show();
+                        Toast.makeText(getContext(), "Semua tangkapan layar dihapus", Toast.LENGTH_SHORT).show();
                     });
                 }
             });
@@ -1200,14 +1200,14 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
         boolean isClean = file.getName().contains("_game");
         meta.setText(String.format(Locale.US, "%dx%d  ·  %.0f KB  ·  %s",
                 opts.outWidth, opts.outHeight, file.length() / 1024.0,
-                isClean ? "仅游戏画面" : "含界面与聊天"));
+                isClean ? "Hanya tampilan game" : "Dengan antarmuka dan chat"));
         box.addView(meta);
 
         new AlertDialog.Builder(ctx)
                 .setView(box)
-                .setPositiveButton("保存到手机相册", (d, w) -> saveScreenshotToSystemGallery(file))
-                .setNeutralButton("分享截图", (d, w) -> shareFile(file, "image/png", "分享游戏截图"))
-                .setNegativeButton("关闭", (d, w) -> d.dismiss())
+                .setPositiveButton("Simpan ke galeri ponsel", (d, w) -> saveScreenshotToSystemGallery(file))
+                .setNeutralButton("Bagikan tangkapan layar", (d, w) -> shareFile(file, "image/png", "Bagikan tangkapan layar game"))
+                .setNegativeButton("Tutup", (d, w) -> d.dismiss())
                 .show();
     }
 
@@ -1226,11 +1226,11 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
                     values.put(MediaStore.Images.Media.IS_PENDING, 1);
                 }
                 Uri uri = resolver.insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, values);
-                if (uri == null) throw new Exception("相册写入失败");
+                if (uri == null) throw new Exception("Gagal menulis ke galeri");
 
                 try (InputStream in = new FileInputStream(file);
                      OutputStream out = resolver.openOutputStream(uri)) {
-                    if (out == null) throw new Exception("相册输出流打开失败");
+                    if (out == null) throw new Exception("Gagal membuka output stream galeri");
                     byte[] buf = new byte[8192];
                     int n;
                     while ((n = in.read(buf)) > 0) {
@@ -1246,7 +1246,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
                 if (act != null && isAdded()) {
                     act.runOnUiThread(() -> {
                         if (!isAdded() || getContext() == null) return;
-                        Toast.makeText(getContext(), "已保存到手机相册", Toast.LENGTH_LONG).show();
+                        Toast.makeText(getContext(), "Tersimpan ke galeri ponsel", Toast.LENGTH_LONG).show();
                     });
                 }
             } catch (Exception e) {
@@ -1254,7 +1254,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
                 if (act != null && isAdded()) {
                     act.runOnUiThread(() -> {
                         if (!isAdded() || getContext() == null) return;
-                        Toast.makeText(getContext(), "保存相册失败: " + e.getMessage(), Toast.LENGTH_SHORT).show();
+                        Toast.makeText(getContext(), "Gagal menyimpan ke galeri: " + e.getMessage(), Toast.LENGTH_SHORT).show();
                     });
                 }
             }
@@ -1334,9 +1334,9 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
             btnRow.setOrientation(LinearLayout.HORIZONTAL);
             btnRow.setPadding(0, (int) (6 * dp), 0, 0);
 
-            TextView btnSave = makeMiniButton(ctx, "存相册", R.drawable.launcher_btn_outline, R.color.launcher_accent);
-            TextView btnShare = makeMiniButton(ctx, "分享", R.drawable.launcher_btn_outline, R.color.launcher_text);
-            TextView btnDel = makeMiniButton(ctx, "删除", R.drawable.launcher_btn_danger, R.color.launcher_danger);
+            TextView btnSave = makeMiniButton(ctx, "Simpan", R.drawable.launcher_btn_outline, R.color.launcher_accent);
+            TextView btnShare = makeMiniButton(ctx, "Bagikan", R.drawable.launcher_btn_outline, R.color.launcher_text);
+            TextView btnDel = makeMiniButton(ctx, "Hapus", R.drawable.launcher_btn_danger, R.color.launcher_danger);
 
             btnRow.addView(btnSave);
             btnRow.addView(btnShare);
@@ -1369,19 +1369,19 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
             String dateStr = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.US).format(new Date(file.lastModified()));
             h.tvTitle.setText(dateStr);
             boolean isClean = file.getName().contains("_game");
-            h.tvBadge.setText(isClean ? "仅游戏画面" : "含界面与聊天");
+            h.tvBadge.setText(isClean ? "Hanya tampilan game" : "Dengan antarmuka dan chat");
             h.tvBadge.setTextColor(accentColor);
             h.btnSave.setTextColor(accentColor);
-            h.tvMeta.setText(String.format(Locale.US, "文件大小：%.0f KB", file.length() / 1024.0));
+            h.tvMeta.setText(String.format(Locale.US, "Ukuran file: %.0f KB", file.length() / 1024.0));
 
             h.itemView.setOnClickListener(v -> previewScreenshot(file));
             h.ivThumb.setOnClickListener(v -> previewScreenshot(file));
             h.btnSave.setOnClickListener(v -> saveScreenshotToSystemGallery(file));
-            h.btnShare.setOnClickListener(v -> shareFile(file, "image/png", "分享游戏截图"));
+            h.btnShare.setOnClickListener(v -> shareFile(file, "image/png", "Bagikan tangkapan layar game"));
             h.btnDelete.setOnClickListener(v -> {
                 file.delete();
                 refreshScreenshotGallery();
-                Toast.makeText(requireContext(), "截图已删除", Toast.LENGTH_SHORT).show();
+                Toast.makeText(requireContext(), "Tangkapan layar dihapus", Toast.LENGTH_SHORT).show();
             });
         }
 
@@ -1392,7 +1392,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
     }
 
     // ════════════════════════════════════════════════════════════════════════
-    //  问题反馈与后台诊断（不向用户直接裸露代码日志）
+    //  Laporan masalah dan diagnostik latar belakang (log kode tidak ditampilkan langsung ke pengguna)
     // ════════════════════════════════════════════════════════════════════════
 
     private void refreshDiagnosticStatus() {
@@ -1424,18 +1424,18 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
                 act.runOnUiThread(() -> {
                     if (!isAdded() || getView() == null) return;
                     if (hasCrash) {
-                        tv_diag_status_title.setText("运行诊断状态：检测到历史异常记录");
+                        tv_diag_status_title.setText("Status diagnostik: ditemukan catatan anomali sebelumnya");
                         tv_diag_status_desc.setText(String.format(Locale.US,
-                                "系统已在后台自动保存 %d 份运行诊断记录。如您刚遇到闪退或卡顿，可直接点击下方「一键复制故障反馈信息」发送给客服或开发者协助排查。",
+                                "Sistem otomatis menyimpan %d catatan diagnostik di latar belakang. Jika kamu baru saja mengalami crash atau lag, ketuk \"Salin Info Masalah\" di bawah lalu kirim ke CS atau developer untuk membantu pengecekan.",
                                 finalLogCount));
                     } else if (finalLogCount > 0) {
-                        tv_diag_status_title.setText("运行诊断状态：正常");
+                        tv_diag_status_title.setText("Status diagnostik: normal");
                         tv_diag_status_desc.setText(String.format(Locale.US,
-                                "客户端运行环境自检通过，当前已归档 %d 份运行记录，近期未发现崩溃异常。",
+                                "Pemeriksaan mandiri lingkungan client lolos, saat ini %d catatan operasional diarsipkan, tidak ada crash baru-baru ini.",
                                 finalLogCount));
                     } else {
-                        tv_diag_status_title.setText("运行诊断状态：就绪");
-                        tv_diag_status_desc.setText("当前尚无历史故障记录。进入游戏后系统将在后台自动守护并记录运行状态。");
+                        tv_diag_status_title.setText("Status diagnostik: siap");
+                        tv_diag_status_desc.setText("Belum ada catatan masalah sebelumnya. Setelah masuk game, sistem akan menjaga dan mencatat status operasional di latar belakang.");
                     }
                 });
             }
@@ -1446,23 +1446,23 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
         File baseDir = appCtx.getExternalFilesDir(null);
         File logcatDir = baseDir != null ? new File(baseDir, "logcat") : null;
         StringBuilder sb = new StringBuilder();
-        sb.append("========== SA-MP Mobile 故障反馈诊断信息 ==========\n");
+        sb.append("========== Info Diagnostik Laporan Masalah SA-MP Mobile ==========\n");
         sb.append(buildDeviceSummaryLine(appCtx)).append("\n\n");
 
         File latest = findLatestClientLog(logcatDir);
         if (latest != null && latest.exists()) {
             List<String> crashes = extractCrashAndErrorLines(latest);
             if (!crashes.isEmpty()) {
-                sb.append("--- 异常摘要 (").append(latest.getName()).append(") ---\n");
+                sb.append("--- Ringkasan anomali (").append(latest.getName()).append(") ---\n");
                 for (String line : crashes) {
                     sb.append(line).append("\n");
                 }
                 sb.append("\n");
             }
-            sb.append("--- 最近一次客户端运行记录 (").append(latest.getName()).append(") ---\n");
+            sb.append("--- Catatan operasi client terakhir (").append(latest.getName()).append(") ---\n");
             sb.append(readFileTail(latest, 160));
         } else {
-            sb.append("尚未生成客户端运行日志记录。\n");
+            sb.append("Log operasi client belum dibuat.\n");
         }
         return sb.toString();
     }
@@ -1477,8 +1477,8 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
             if (act != null && isAdded()) {
                 act.runOnUiThread(() -> {
                     if (!isAdded() || getContext() == null) return;
-                    copyTextToClipboard("SA-MP Mobile 故障反馈", report);
-                    Toast.makeText(getContext(), "故障反馈信息已复制到剪贴板，可直接粘贴发送！", Toast.LENGTH_LONG).show();
+                    copyTextToClipboard("Laporan Masalah SA-MP Mobile", report);
+                    Toast.makeText(getContext(), "Info laporan masalah disalin ke clipboard, tinggal ditempel dan dikirim!", Toast.LENGTH_LONG).show();
                 });
             }
         });
@@ -1491,7 +1491,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
         ioExecutor.execute(() -> {
             try {
                 File baseDir = appCtx.getExternalFilesDir(null);
-                if (baseDir == null) throw new IllegalStateException("存储目录不可用");
+                if (baseDir == null) throw new IllegalStateException("Direktori penyimpanan tidak tersedia");
                 File dir = new File(baseDir, "logcat");
                 if (!dir.exists()) dir.mkdirs();
                 File reportFile = new File(dir, "SAMP_Feedback_Report.log");
@@ -1503,7 +1503,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
                 if (act != null && isAdded()) {
                     act.runOnUiThread(() -> {
                         if (!isAdded() || getContext() == null) return;
-                        shareFile(reportFile, "text/plain", "导出故障反馈日志文件");
+                        shareFile(reportFile, "text/plain", "Ekspor file log laporan masalah");
                     });
                 }
             } catch (Exception e) {
@@ -1511,7 +1511,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
                 if (act != null && isAdded()) {
                     act.runOnUiThread(() -> {
                         if (!isAdded() || getContext() == null) return;
-                        Toast.makeText(getContext(), "导出反馈文件失败: " + e.getMessage(), Toast.LENGTH_SHORT).show();
+                        Toast.makeText(getContext(), "Gagal mengekspor file laporan: " + e.getMessage(), Toast.LENGTH_SHORT).show();
                     });
                 }
             }
@@ -1522,7 +1522,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
         Context ctx = getContext();
         if (ctx == null) return;
         final Context appCtx = ctx.getApplicationContext();
-        showAlertDialog("确定要清理所有历史日志缓存文件吗？", (d, w) -> {
+        showAlertDialog("Yakin ingin membersihkan semua cache log riwayat?", (d, w) -> {
             ioExecutor.execute(() -> {
                 File baseDir = appCtx.getExternalFilesDir(null);
                 File logcatDir = baseDir != null ? new File(baseDir, "logcat") : null;
@@ -1537,7 +1537,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
                     act.runOnUiThread(() -> {
                         if (!isAdded() || getContext() == null) return;
                         refreshDiagnosticStatus();
-                        Toast.makeText(getContext(), "日志缓存已清理", Toast.LENGTH_SHORT).show();
+                        Toast.makeText(getContext(), "Cache log dibersihkan", Toast.LENGTH_SHORT).show();
                     });
                 }
             });
@@ -1600,7 +1600,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
 
     private String buildDeviceSummaryLine(Context appCtx) {
         boolean is64 = android.os.Process.is64Bit();
-        String abi = is64 ? "64位" : "32位";
+        String abi = is64 ? "64-bit" : "32-bit";
         File extDir = appCtx.getExternalFilesDir(null);
         long freeMB = 0;
         if (extDir != null && extDir.exists()) {
@@ -1608,8 +1608,8 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
             freeMB = (stat.getAvailableBlocksLong() * stat.getBlockSizeLong()) / (1024 * 1024);
         }
         return String.format(Locale.US,
-                "版本: v%s (%s) | 设备: %s %s | 系统: Android %s | 剩余空间: %d MB\n"
-                + "模组开关: Modloader=%b, AML=%b, JPatch=%b, MonetLoader=%b, CLEO=%b",
+                "Versi: v%s (%s) | Perangkat: %s %s | Sistem: Android %s | Sisa ruang: %d MB\n"
+                + "Saklar mod: Modloader=%b, AML=%b, JPatch=%b, MonetLoader=%b, CLEO=%b",
                 BuildConfig.VERSION_NAME, abi,
                 Build.MANUFACTURER, Build.MODEL, Build.VERSION.RELEASE, freeMB,
                 settings_prefs.getBoolean("modloader", false),
@@ -1620,66 +1620,66 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
     }
 
     // ════════════════════════════════════════════════════════════════════════
-    //  帮助与关于
+    //  Bantuan dan tentang
     // ════════════════════════════════════════════════════════════════════════
 
     private void populateHelpAndAbout() {
         tv_help_mods_body.setText(
-                "1. 在哪里开启和管理模组？\n"
-                + "请返回启动器主界面，点击最左侧导航栏的「模组」板块。您可以在模组板块中统一开启或关闭各类加载器，并单独管理每一个模组包与脚本。\n\n"
-                + "2. 如何安装车包、人物皮肤、武器与贴图音效模组？\n"
-                + "客户端支持免打包文件替换。只需将下载好的模组文件夹（内含 .dff 模型、.txd 贴图或音效文件）放入游戏数据目录的 modloader/ 文件夹下，随后在主界面「模组」板块开启资源加载器即可自动生效，不会破坏原始数据包。\n\n"
-                + "3. 如何使用 Lua 辅助脚本与原生扩展插件？\n"
-                + "• Lua 脚本：将 .lua 脚本文件放入 monetloader/ 目录，并在主界面「模组」板块中启用脚本加载器；\n"
-                + "• 原生插件与画质补丁：在主界面「模组」板块中可一键开启扩展插件与引擎修复补丁，点击「画质补丁配置」还可按需开关各项渲染优化。\n\n"
-                + "4. 安装新模组后进游戏闪退怎么办？\n"
-                + "不同模组之间可能存在模型 ID 冲突或旧版脚本不兼容。只需在主界面「模组」板块中暂时关闭最近新增的模组开关，即可立即恢复正常进服；也可在本页「问题反馈」中一键复制故障信息交由开发者排查。");
+                "1. Di mana mengaktifkan dan mengelola mod?\n"
+                + "Kembali ke layar utama launcher, lalu ketuk tab \"Mod\" di navigasi paling kiri. Di sana kamu bisa mengaktifkan atau menonaktifkan semua jenis loader dan mengelola setiap paket mod dan skrip satu per satu.\n\n"
+                + "2. Bagaimana memasang mod paket kendaraan, skin karakter, senjata, tekstur, dan suara?\n"
+                + "Client mendukung penggantian file tanpa perlu dikemas. Cukup letakkan folder mod yang sudah diunduh (berisi model .dff, tekstur .txd, atau file suara) ke folder modloader/ di direktori data game, lalu aktifkan pemuat resource di tab \"Mod\" pada layar utama. Mod langsung berlaku tanpa merusak paket data asli.\n\n"
+                + "3. Bagaimana menggunakan skrip bantu Lua dan plugin ekstensi native?\n"
+                + "• Skrip Lua: letakkan file skrip .lua di direktori monetloader/, lalu aktifkan pemuat skrip di tab \"Mod\" pada layar utama;\n"
+                + "• Plugin native dan patch kualitas: di tab \"Mod\" pada layar utama kamu bisa mengaktifkan plugin ekstensi dan patch perbaikan engine sekali ketuk. Ketuk \"Konfigurasi patch kualitas\" untuk menyalakan atau mematikan tiap optimasi render.\n\n"
+                + "4. Game crash setelah memasang mod baru, bagaimana?\n"
+                + "Antar mod bisa saja bentrok ID model atau skrip versi lama tidak kompatibel. Cukup matikan sementara saklar mod yang baru ditambahkan di tab \"Mod\" pada layar utama, dan kamu bisa langsung masuk server lagi seperti biasa. Kamu juga bisa menyalin info masalah sekali ketuk lewat \"Laporan Masalah\" di halaman ini untuk diperiksa developer.");
 
         tv_help_faq_body.setText(
-                "1. 如何使用自由镜头、调整摇杆大小或自定义游戏按键位置？\n"
-                + "• 自由镜头：在「镜头设置」中开启「自由镜头（镜头不自动回正）」，行走或驾车时镜头将始终停留在您旋转到的方向；\n"
-                + "• 分段灵敏度：在「镜头设置」中可分别调节步行、载具与开镜瞄准时的独立镜头灵敏度；\n"
-                + "• 自定义按键位置：在「操作设置」中点击「进入游戏时自动打开按键位置调整」（或在游戏内展开底部快捷栏点击 HUD 键 / 输入 /hudedit），即可像单机版一样自由拖拽和缩放屏幕按键。\n\n"
-                + "2. 步战时如何切换视角远近、开镜瞄准、格挡或乘坐副驾驶？\n"
-                + "• 切换视角：点击游戏画面右上角的镜头图标即可在近距、标准、远距视角间切换，也可在「镜头设置」中设定默认距离；\n"
-                + "• 瞄准与射击：持枪时点击右侧独立准星按钮进入瞄准状态，轻点开火键单发点射、按住连续射击；\n"
-                + "• 近战格挡：徒手或持近战武器时按住格挡键即可保持防御姿态；\n"
-                + "• 乘坐副驾驶：靠近载具时点击屏幕右侧出现的 G 键图标，或展开底部功能键盘点击 G。\n\n"
-                + "3. 进入服务器后中文显示为乱码怎么解决？\n"
-                + "在「联机设置」中修改「服务器文字编码」：国内大多数服务器使用 GBK 编码，部分新版服务器使用 UTF-8，港台服务器常使用 BIG5。\n\n"
-                + "4. 如何拍摄不含聊天框和界面按钮的纯净游戏截图？\n"
-                + "在「截图库」中将截图范围设为「仅游戏画面」，或在游戏聊天框直接输入 /ss game，即可拍摄隐藏所有界面与按键的纯净游戏画面。");
+                "1. Bagaimana memakai kamera bebas, mengatur ukuran joystick, atau mengubah posisi tombol game?\n"
+                + "• Kamera bebas: aktifkan \"Kamera bebas (kamera tidak kembali otomatis)\" di \"Pengaturan Kamera\", maka saat berjalan atau menyetir kamera akan tetap menghadap arah yang kamu putar;\n"
+                + "• Sensitivitas terpisah: di \"Pengaturan Kamera\" kamu bisa mengatur sensitivitas kamera sendiri-sendiri untuk berjalan kaki, kendaraan, dan saat membidik;\n"
+                + "• Posisi tombol kustom: di \"Pengaturan Kontrol\" ketuk \"Buka pengaturan posisi tombol otomatis saat masuk game\" (atau di dalam game buka bar pintasan bawah lalu ketuk tombol HUD / ketik /hudedit), lalu seret dan ubah ukuran tombol layar sebebasnya seperti versi single player.\n\n"
+                + "2. Saat bertarung di darat, bagaimana mengganti jarak pandang, membidik, menangkis, atau naik di kursi penumpang depan?\n"
+                + "• Ganti sudut pandang: ketuk ikon kamera di kanan atas layar game untuk berganti antara jarak dekat, standar, dan jauh. Jarak default juga bisa diatur di \"Pengaturan Kamera\";\n"
+                + "• Membidik dan menembak: saat memegang senjata, ketuk tombol crosshair terpisah di sisi kanan untuk membidik, ketuk ringan tombol tembak untuk satu tembakan, tahan untuk tembakan beruntun;\n"
+                + "• Menangkis jarak dekat: saat tangan kosong atau memegang senjata jarak dekat, tahan tombol tangkis untuk menjaga posisi bertahan;\n"
+                + "• Naik kursi penumpang depan: dekati kendaraan lalu ketuk ikon tombol G di sisi kanan layar, atau buka keyboard fungsi di bawah dan ketuk G.\n\n"
+                + "3. Teks Mandarin tampil acak-acakan setelah masuk server, bagaimana mengatasinya?\n"
+                + "Ubah \"Encoding teks server\" di \"Pengaturan Multiplayer\": sebagian besar server di Tiongkok daratan memakai GBK, sebagian server baru memakai UTF-8, dan server Hong Kong/Taiwan biasanya memakai BIG5.\n\n"
+                + "4. Bagaimana mengambil tangkapan layar game bersih tanpa kotak chat dan tombol antarmuka?\n"
+                + "Di \"Galeri Tangkapan Layar\", atur cakupan tangkapan layar ke \"Hanya tampilan game\", atau langsung ketik /ss game di chat game untuk mengambil tampilan game bersih tanpa antarmuka dan tombol.");
 
         tv_help_commands.setText(
-                "/ss 或 /screenshot      立即截图（也可点击底部快捷键盘 F8）\n"
-                + "/ss game               强制拍摄一张不含界面与聊天的纯净画面\n"
-                + "/hudedit               打开游戏内触控按键位置与大小编辑器\n"
-                + "/freecam               实时开关自由镜头（镜头不自动回正）\n"
-                + "/headmove              开关角色头部随视角方向转动\n"
-                + "/pagesize [5-20]       修改聊天窗口同时显示的消息行数\n"
-                + "/timestamp             开关聊天消息前方的接收时间显示\n"
-                + "/clearmychat           清空当前聊天窗口的历史消息\n"
-                + "/save [备注]           记录当前人物或车辆坐标\n"
-                + "/dl                    开关周围载具编号与距离坐标显示\n"
-                + "/dw                    开关右侧击杀通报列表\n"
-                + "/q 或 /quit            断开服务器连接并退出游戏");
+                "/ss atau /screenshot     ambil tangkapan layar langsung (bisa juga ketuk F8 di keyboard pintasan bawah)\n"
+                + "/ss game                 paksa ambil tampilan bersih tanpa antarmuka dan chat\n"
+                + "/hudedit                 buka editor posisi dan ukuran tombol sentuh di dalam game\n"
+                + "/freecam                 nyalakan/matikan kamera bebas secara langsung (kamera tidak kembali otomatis)\n"
+                + "/headmove                nyalakan/matikan kepala karakter mengikuti arah pandang\n"
+                + "/pagesize [5-20]         ubah jumlah baris pesan yang tampil sekaligus di jendela chat\n"
+                + "/timestamp               nyalakan/matikan tampilan waktu terima di depan pesan chat\n"
+                + "/clearmychat             bersihkan riwayat pesan di jendela chat saat ini\n"
+                + "/save [catatan]          catat koordinat karakter atau kendaraan saat ini\n"
+                + "/dl                      nyalakan/matikan tampilan ID dan jarak kendaraan di sekitar\n"
+                + "/dw                      nyalakan/matikan daftar notifikasi kill di sisi kanan\n"
+                + "/q atau /quit            putuskan koneksi server dan keluar dari game");
 
         tv_about_version_line.setText(String.format(Locale.US,
-                "SA-MP Mobile 移动端联机客户端  ·  版本 v%s",
+                "SA-MP Mobile Client Multiplayer Mobile  ·  Versi v%s",
                 BuildConfig.VERSION_NAME));
 
         tv_about_summary.setText(
-                "专为移动端打造的圣安地列斯多人联机启动器与游戏客户端，全面支持 0.3.7 与 0.3.DL 服务器协议，集成原生画质调节、纯净截图库与模块化扩展支持。\n\n"
-                + "开源致谢：基于 Alyn SA-MP Mobile 二次开发，致谢 AML / MonetLoader / CLEO 等社区开源项目。");
+                "Launcher dan client game multiplayer San Andreas yang dibuat khusus untuk perangkat mobile, mendukung penuh protokol server 0.3.7 dan 0.3.DL, dengan pengaturan kualitas grafis native, galeri tangkapan layar bersih, dan dukungan ekstensi modular.\n\n"
+                + "Ucapan terima kasih open source: dikembangkan lanjut dari Alyn SA-MP Mobile, terima kasih kepada proyek open source komunitas seperti AML / MonetLoader / CLEO.");
     }
 
     // ════════════════════════════════════════════════════════════════════════
-    //  通用工具方法
+    //  Metode utilitas umum
     // ════════════════════════════════════════════════════════════════════════
 
     private void shareFile(File file, String mimeType, String chooserTitle) {
         if (file == null || !file.exists()) {
-            Toast.makeText(requireContext(), "文件不存在", Toast.LENGTH_SHORT).show();
+            Toast.makeText(requireContext(), "File tidak ada", Toast.LENGTH_SHORT).show();
             return;
         }
         try {
@@ -1691,7 +1691,7 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
             intent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
             startActivity(Intent.createChooser(intent, chooserTitle));
         } catch (Exception e) {
-            Toast.makeText(requireContext(), "分享失败: " + e.getMessage(), Toast.LENGTH_SHORT).show();
+            Toast.makeText(requireContext(), "Gagal membagikan: " + e.getMessage(), Toast.LENGTH_SHORT).show();
         }
     }
 
@@ -1717,10 +1717,10 @@ public class SettingsPageFragment extends Fragment implements LauncherThemeManag
 
     private void showAlertDialog(String message, DialogInterface.OnClickListener positiveListener, DialogInterface.OnClickListener negativeListener) {
         new AlertDialog.Builder(requireActivity())
-                .setTitle("提示")
+                .setTitle("Info")
                 .setMessage(message)
-                .setPositiveButton("确定", positiveListener)
-                .setNegativeButton("取消", negativeListener)
+                .setPositiveButton("OK", positiveListener)
+                .setNegativeButton("Batal", negativeListener)
                 .show();
     }
 }
